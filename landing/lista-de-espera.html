@@ -49,13 +49,21 @@ a{color:inherit}
 .hero .lead{margin-top:18px}
 .hero .cta{margin-top:24px}
 .hero .meta{margin-top:20px}
-.hwant{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 22px;max-width:36em}
-.hwant li{border-left:3px solid var(--lime);padding-left:12px;font-size:15px;color:#E4E4E4;line-height:1.35}
-.hwant b{display:block;color:#fff;font-weight:600;font-size:17px;margin-bottom:2px}
-.tc{position:absolute;right:max(5vw,16px);bottom:clamp(32px,4vw,64px);width:min(300px,26vw);text-align:right;background:rgba(24,24,24,.55);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);padding:14px 16px;border-radius:6px;color:#fff;text-decoration:none;text-shadow:0 1px 12px rgba(0,0,0,.35)}
-.tc svg{display:block;width:70px;height:36px;color:var(--lime);margin:0 0 6px auto;transform:scaleX(-1)}
-.tc b{display:block;font-family:Caveat,"Segoe Print",cursive;font-size:clamp(26px,2.3vw,34px);line-height:1;color:var(--lime)}
-.tc small{display:block;font-size:14px;margin-top:6px;color:#F2F2F2}
+.hwant{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 28px}
+.hwant li{border-left:3px solid #8FD47A;padding-left:14px;font-size:16px;color:var(--soft);line-height:1.4}
+.hwant b{display:block;color:var(--ink);font-weight:600;font-size:18px;margin-bottom:4px}
+.outs{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,72px);align-items:start;margin-top:clamp(24px,4vw,48px)}
+.when{margin-top:18px;font-weight:600;font-size:15px}
+.tbtn{font-size:15px;font-weight:600;color:#fff;text-decoration:none;border:1.5px solid rgba(255,255,255,.7);border-radius:999px;padding:10px 18px;min-height:44px;display:inline-flex;align-items:center}
+.tbtn:hover{background:#fff;color:var(--dark)}
+.proof{list-style:none;padding:0;margin:clamp(28px,3.5vw,44px) 0 0;display:flex;flex-wrap:wrap;gap:12px 0;border-top:1px solid rgba(255,255,255,.25);padding-top:20px;max-width:36em}
+.proof li{flex:1 1 9em;font-size:14px;color:#E4E4E4;line-height:1.3;padding-right:16px}
+.proof li+li{border-left:1px solid rgba(255,255,255,.25);padding-left:16px}
+.proof b{display:block;font-family:"Playfair Display",Georgia,serif;font-weight:500;font-size:clamp(24px,2.2vw,30px);color:var(--lime);line-height:1.1;margin-bottom:2px}
+.tc{position:absolute;right:max(5vw,16px);bottom:clamp(32px,4vw,64px);width:min(330px,27vw);display:flex;gap:14px;align-items:center;background:#F4F4F1;color:var(--ink);padding:14px 18px 14px 14px;border-radius:10px;text-decoration:none;box-shadow:0 18px 40px rgba(0,0,0,.28)}
+.tcn{flex:none;width:58px;height:58px;border-radius:50%;background:var(--lime);display:grid;place-items:center;font-family:"Playfair Display",Georgia,serif;font-size:24px;font-weight:600}
+.tc b{display:block;font-weight:600;font-size:16px;line-height:1.25}
+.tc small{display:block;font-size:13px;margin-top:3px;color:var(--soft);line-height:1.35}
 dialog.nl{border:0;padding:0;border-radius:6px;max-width:min(520px,calc(100vw - 32px));width:100%;background:var(--paper);color:var(--ink);box-shadow:0 30px 80px rgba(0,0,0,.4)}
 dialog.nl::backdrop{background:rgba(20,20,20,.62)}
 .nlh{background:var(--lime);padding:28px 28px 22px;position:relative}
@@ -95,6 +103,7 @@ dialog.nl::backdrop{background:rgba(20,20,20,.62)}
 .fit li::before{position:absolute;left:0;top:0;font-weight:700}
 #yes li::before{content:"✓";color:#3C8C2C}#no li::before{content:"✕";color:#A33}
 .sticky{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:40;display:flex;align-items:center;gap:16px;background:var(--dark);color:#F2F2F2;border-radius:999px;padding:8px 8px 8px 20px;box-shadow:0 8px 30px rgba(0,0,0,.25);font-size:14px;max-width:calc(100% - 32px)}
+.sticky[hidden]{display:none}
 .sticky a{background:var(--lime);color:var(--dark);font-weight:600;text-decoration:none;border-radius:999px;padding:12px 20px;white-space:nowrap;min-height:44px;display:flex;align-items:center}
 @media(max-width:560px){.sticky span{display:none}.sticky{padding:6px;left:16px;right:16px;transform:none;justify-content:center}.sticky a{flex:1;justify-content:center}}
 
@@ -268,37 +277,34 @@ summary{cursor:pointer;font-family:"Playfair Display",serif;font-size:22px;list-
 summary::-webkit-details-marker{display:none}
 details p{margin-top:8px;color:var(--soft);max-width:44em}
 footer{font-size:14px}
-@media(max-width:860px){.tc{position:static;width:auto;display:block;padding:22px 0 30px;text-align:left;background:none;backdrop-filter:none;-webkit-backdrop-filter:none;border-radius:0}.tc svg{display:none}.hwant{grid-template-columns:minmax(0,1fr)}.hero{min-height:0;padding-bottom:0;background:#5E6062}.stage{display:none}.hcopy{max-width:none}
+@media(max-width:860px){.tc{position:relative;width:auto;margin:-36px 0 28px;z-index:1}.outs{grid-template-columns:minmax(0,1fr)}.hero{min-height:0;padding-bottom:0;background:#5E6062}.stage{display:none}.hcopy{max-width:none}
 .hero-m{display:block;position:relative;margin:24px calc(-1*max(5vw,16px)) 0}
 .hero-m img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;object-position:center 6%;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 18%);mask-image:linear-gradient(180deg,transparent 0,#000 18%)}
 .fnote svg{transform:rotate(70deg);width:80px}
 .two,.fit,.price{grid-template-columns:minmax(0,1fr)}.side{max-width:none}.dates{grid-template-columns:repeat(2,minmax(0,1fr))}.want,.facts,.nums,.ladder{grid-template-columns:repeat(2,minmax(0,1fr))}.ladder li{min-height:0!important;border-radius:4px}.kit{grid-template-columns:minmax(0,1fr)}.mock{max-width:640px;margin-inline:auto;width:100%;top:0;padding-bottom:12%}}
-@media(max-width:560px){.paths{grid-template-columns:minmax(0,1fr)}.want,.facts,.test,.ladder{grid-template-columns:minmax(0,1fr)}.wins li{grid-template-columns:minmax(0,1fr);gap:2px}.row{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.hwant{grid-template-columns:minmax(0,1fr)}.tbtn{padding:8px 14px;font-size:14px}.paths{grid-template-columns:minmax(0,1fr)}.want,.facts,.test,.ladder{grid-template-columns:minmax(0,1fr)}.wins li{grid-template-columns:minmax(0,1fr);gap:2px}.row{grid-template-columns:minmax(0,1fr)}}
 </style>
 
 <section class="band hero">
   <div class="stage" role="img" aria-label="Vero Lombardo de pie, con traje negro, en un estudio de fondo gris"></div>
   <div class="wrap">
-    <div class="top"><b>Vero Lombardo</b><span>Voz Ejecutiva · cohorte 2</span></div>
+    <div class="top"><b>Vero Lombardo</b><a class="tbtn" href="#lista">Reservar mi lugar</a></div>
     <div class="hcopy">
-      <p class="litag"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg><span>Programa en vivo<br>de LinkedIn</span></p>
+      <p class="litag"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg><span>Programa en vivo<br>para LinkedIn</span></p>
       <h1>No necesitás ser influencer. <em>Necesitás <span class="ul anno">influencia.<svg class="draw" viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M5 18 C70 9 150 6 295 12"/><path pathLength="1" d="M40 26 C120 19 200 18 262 22"/></svg></span></em></h1>
       <p class="lead">Ves a gente con menos experiencia que vos ocupando el lugar de referente en tu industria. Sabés de lo tuyo. Es hora de que se vea.</p>
-      <ul class="hwant">
-        <li><b>Que te busquen a vos</b>clientes, socios y talento que llegan solos</li>
-        <li><b>Que te inviten a hablar</b>escenarios, paneles y podcasts de tu industria</li>
-        <li><b>Que te citen</b>medios, colegas y LinkedIn News</li>
-        <li><b>Ser la única opción</b>una categoría propia, fuera del mar de perfiles iguales</li>
-      </ul>
-      <p class="lead2 soft">Voz Ejecutiva es el programa para founders, CEOs y directores: en 8 encuentros en vivo armás tu posicionamiento, tu perfil y un sistema de contenido con IA para lograrlo.</p>
-      <div class="meta"><span class="chip">Arranca el miércoles 17 de febrero de 2027</span><span class="chip">8 clases en vivo</span><span class="chip">Cupo limitado</span></div>
       <a class="cta" href="#lista">Quiero entrar a la lista de espera</a>
-      <p class="micro">Gratis y sin compromiso · te llevás 2 regalos</p>
+      <p class="micro">Gratis y sin compromiso · te llevás 2 regalos · cohorte 2 desde el 17 de febrero</p>
+      <ul class="proof" aria-label="Credenciales">
+        <li><b>#1 mundial</b>Employer Branding · Favikon</li>
+        <li><b>+60</b>multinacionales como clientes</li>
+        <li><b>19.400</b>seguidores en LinkedIn</li>
+      </ul>
     </div>
     <div class="hero-m anno">
       <img src="img/vero-hero.jpg" alt="Vero Lombardo de pie, con traje negro, en un estudio de fondo gris">
     </div>
-    <a class="tc anno" href="https://www.linkedin.com/in/vero-lombardo/" target="_blank" rel="noopener"><svg class="draw" viewBox="0 0 120 60" aria-hidden="true"><path pathLength="1" d="M112 52 C80 56 30 44 10 12"/><path pathLength="1" d="M4 30 L9 9 L29 18"/></svg><b>Top Creator #1 en LinkedIn</b><small>Communication Skills<br>y Employer Branding · Favikon 2026</small></a>
+    <a class="tc" href="https://www.linkedin.com/in/vero-lombardo/" target="_blank" rel="noopener"><span class="tcn">#1</span><span><b>Top Creator en LinkedIn</b><small>Communication Skills y Employer Branding · Favikon 2026</small></span></a>
   </div>
 </section>
 
@@ -307,8 +313,21 @@ footer{font-size:14px}
   <div class="marquee"><ul class="track"><li><img src="img/logos/apple.png" alt="Apple" style="height:44px" loading="lazy" decoding="async"></li><li><img src="img/logos/unilever.png" alt="Unilever" style="height:44px" loading="lazy" decoding="async"></li><li><img src="img/logos/walmart.png" alt="Walmart" style="height:26px" loading="lazy" decoding="async"></li><li><img src="img/logos/samsung.png" alt="Samsung" style="height:22px" loading="lazy" decoding="async"></li><li><img src="img/logos/mcdonalds.png" alt="McDonald's" style="height:44px" loading="lazy" decoding="async"></li><li><img src="img/logos/hp.png" alt="HP" style="height:44px" loading="lazy" decoding="async"></li><li><img src="img/logos/metlife.png" alt="MetLife" style="height:24px" loading="lazy" decoding="async"></li><li><img src="img/logos/asics.png" alt="ASICS" style="height:30px" loading="lazy" decoding="async"></li><li><img src="img/logos/aon.png" alt="Aon" style="height:42px" loading="lazy" decoding="async"></li><li><img src="img/logos/akzonobel.png" alt="AkzoNobel" style="height:22px" loading="lazy" decoding="async"></li><li><img src="img/logos/puig.png" alt="Puig" style="height:23px" loading="lazy" decoding="async"></li><li><img src="img/logos/bat.png" alt="BAT" style="height:34px" loading="lazy" decoding="async"></li><li><img src="img/logos/pedidosya.png" alt="PedidosYa" style="height:25px" loading="lazy" decoding="async"></li><li><img src="img/logos/falabella.png" alt="Falabella" style="height:37px" loading="lazy" decoding="async"></li><li><img src="img/logos/sodimac.png" alt="Sodimac" style="height:22px" loading="lazy" decoding="async"></li><li><img src="img/logos/alsea.png" alt="Alsea" style="height:34px" loading="lazy" decoding="async"></li><li><img src="img/logos/cerveceria-quilmes.png" alt="Cervecería y Maltería Quilmes" style="height:32px" loading="lazy" decoding="async"></li><li><img src="img/logos/telecom.png" alt="Telecom" style="height:23px" loading="lazy" decoding="async"></li><li><img src="img/logos/banco-galicia.png" alt="Banco Galicia" style="height:26px" loading="lazy" decoding="async"></li><li><img src="img/logos/ternium.png" alt="Ternium" style="height:30px" loading="lazy" decoding="async"></li><li><img src="img/logos/bairesdev.png" alt="BairesDev" style="height:22px" loading="lazy" decoding="async"></li><li><img src="img/logos/farmacity.png" alt="Farmacity" style="height:25px" loading="lazy" decoding="async"></li><li><img src="img/logos/dia.png" alt="Dia" style="height:30px" loading="lazy" decoding="async"></li><li><img src="img/logos/molinos.png" alt="Molinos" style="height:40px" loading="lazy" decoding="async"></li><li><img src="img/logos/molinos-agro.png" alt="Molinos Agro" style="height:33px" loading="lazy" decoding="async"></li><li><img src="img/logos/perez-companc.png" alt="Grupo Perez Companc" style="height:40px" loading="lazy" decoding="async"></li><li><img src="img/logos/pluspetrol.png" alt="Pluspetrol" style="height:32px" loading="lazy" decoding="async"></li><li><img src="img/logos/grupo-penaflor.png" alt="Grupo Peñaflor" style="height:22px" loading="lazy" decoding="async"></li><li><img src="img/logos/msu-energy.png" alt="MSU Energy" style="height:30px" loading="lazy" decoding="async"></li><li><img src="img/logos/metrogas.png" alt="Metrogas" style="height:31px" loading="lazy" decoding="async"></li><li><img src="img/logos/mega.png" alt="Compañía Mega" style="height:25px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/apple.png" alt="" style="height:44px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/unilever.png" alt="" style="height:44px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/walmart.png" alt="" style="height:26px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/samsung.png" alt="" style="height:22px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/mcdonalds.png" alt="" style="height:44px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/hp.png" alt="" style="height:44px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/metlife.png" alt="" style="height:24px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/asics.png" alt="" style="height:30px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/aon.png" alt="" style="height:42px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/akzonobel.png" alt="" style="height:22px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/puig.png" alt="" style="height:23px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/bat.png" alt="" style="height:34px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/pedidosya.png" alt="" style="height:25px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/falabella.png" alt="" style="height:37px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/sodimac.png" alt="" style="height:22px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/alsea.png" alt="" style="height:34px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/cerveceria-quilmes.png" alt="" style="height:32px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/telecom.png" alt="" style="height:23px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/banco-galicia.png" alt="" style="height:26px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/ternium.png" alt="" style="height:30px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/bairesdev.png" alt="" style="height:22px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/farmacity.png" alt="" style="height:25px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/dia.png" alt="" style="height:30px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/molinos.png" alt="" style="height:40px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/molinos-agro.png" alt="" style="height:33px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/perez-companc.png" alt="" style="height:40px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/pluspetrol.png" alt="" style="height:32px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/grupo-penaflor.png" alt="" style="height:22px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/msu-energy.png" alt="" style="height:30px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/metrogas.png" alt="" style="height:31px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/mega.png" alt="" style="height:25px" loading="lazy" decoding="async"></li></ul></div>
 </section>
 
-<section class="band" style="padding-top:clamp(8px,2vw,24px)">
+<section class="band" style="padding-top:clamp(8px,2vw,24px)" aria-labelledby="out">
   <div class="wrap">
+    <div class="outs">
+      <div>
+        <h2 id="out">Lo que cambia <em>cuando tu voz se ve.</em></h2>
+        <p class="soft" style="margin-top:18px">Voz Ejecutiva es el programa para founders, CEOs y directores: en 8 encuentros en vivo armás tu posicionamiento, tu perfil y un sistema de contenido con IA para lograrlo.</p>
+        <p class="when">Arranca el miércoles 17 de febrero de 2027 · 8 clases en vivo · cupo limitado</p>
+      </div>
+      <ul class="hwant">
+        <li><b>Que te busquen a vos</b>clientes, socios y talento que llegan solos</li>
+        <li><b>Que te inviten a hablar</b>escenarios, paneles y podcasts de tu industria</li>
+        <li><b>Que te citen</b>medios, colegas y LinkedIn News</li>
+        <li><b>Ser la única opción</b>una categoría propia, fuera del mar de perfiles iguales</li>
+      </ul>
+    </div>
     <div class="test"><strong>3 seg.</strong><p>Es lo que tarda alguien en decidir si te sigue cuando entra a tu perfil. ¿Puede contar en una línea de qué sos referente? Si la respuesta es no, por ahí empezamos. <a class="tlink" href="#lista">Revisá el tuyo con el checklist de los 3 segundos, gratis →</a></p></div>
   </div>
 </section>
