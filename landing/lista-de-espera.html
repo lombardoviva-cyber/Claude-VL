@@ -121,6 +121,29 @@ dialog.nl::backdrop{background:rgba(20,20,20,.62)}
 .lr{width:min(520px,42vw)}
 .lphoto{display:none}}
 .gris form{color:var(--ink)}
+.paths{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:24px}
+.paths div{border:1px solid rgba(255,255,255,.35);border-radius:6px;padding:16px;display:flex;flex-direction:column;gap:4px}
+.paths b{font-weight:600;font-size:17px}
+.paths span{font-size:15px;color:#E4E4E4;margin-bottom:10px}
+.pay{margin-top:auto;display:inline-flex;align-items:center;justify-content:center;min-height:44px;border-radius:999px;background:var(--lime);color:var(--ink);font-weight:600;text-decoration:none;padding:10px 18px}
+.pay.ghost{background:transparent;color:#fff;border:1px solid #fff}
+.ty{background:var(--paper);color:var(--ink);border-radius:6px;padding:clamp(22px,3vw,36px);display:grid;gap:18px}
+.gris .ty .soft{color:var(--soft)}
+.ty .okk{display:inline-flex;align-items:center;gap:8px;font-weight:600;color:#2E6B1F}
+.ty .okk i{width:26px;height:26px;border-radius:50%;background:var(--lime);display:grid;place-items:center;font-style:normal;color:var(--ink)}
+.ty h3{font-size:clamp(28px,3vw,36px)}
+.gifts{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center}
+.gift{background:var(--dark);color:#F2F2F2;border-radius:6px;padding:18px 16px;aspect-ratio:4/5;display:flex;flex-direction:column;justify-content:space-between;transform:rotate(-2deg)}
+.gift+.plus+.gift{transform:rotate(2deg)}
+.gift small{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#BDBDBD}
+.gift strong{font-family:"Playfair Display",Georgia,serif;font-weight:500;font-size:clamp(22px,2.4vw,30px);line-height:1.05;color:var(--lime)}
+.plus{font-size:26px;text-align:center}
+.free{justify-self:start;background:var(--lime);border-radius:99px;padding:4px 12px;font-weight:700;font-size:13px;letter-spacing:.06em}
+.ty ul{list-style:none;margin:0;padding:0;display:grid;gap:4px;color:var(--soft)}
+.up{background:var(--dark);color:#F2F2F2;border-radius:6px;padding:20px;display:grid;gap:10px}
+.up p{color:#DADADA}
+.up .btns{display:flex;flex-wrap:wrap;gap:10px}
+.up .pay.ghost{color:#fff}
 .gris .soft{color:#ECECEC}
 .gris .fnote{color:var(--lime)}
 .two{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,80px)}
@@ -231,7 +254,7 @@ footer{font-size:14px}
 .hero-m img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;object-position:center 6%;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 18%);mask-image:linear-gradient(180deg,transparent 0,#000 18%)}
 .fnote svg{transform:rotate(70deg);width:80px}
 .two,.fit,.price{grid-template-columns:minmax(0,1fr)}.side{max-width:none}.dates{grid-template-columns:repeat(2,minmax(0,1fr))}.want,.facts,.nums,.ladder{grid-template-columns:repeat(2,minmax(0,1fr))}.ladder li{min-height:0!important;border-radius:4px}.kit{grid-template-columns:minmax(0,1fr)}.mock{max-width:640px;margin-inline:auto;width:100%;top:0;padding-bottom:12%}}
-@media(max-width:560px){.want,.facts,.test,.ladder{grid-template-columns:minmax(0,1fr)}.wins li{grid-template-columns:minmax(0,1fr);gap:2px}.row{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.paths{grid-template-columns:minmax(0,1fr)}.want,.facts,.test,.ladder{grid-template-columns:minmax(0,1fr)}.wins li{grid-template-columns:minmax(0,1fr);gap:2px}.row{grid-template-columns:minmax(0,1fr)}}
 </style>
 
 <section class="band hero">
@@ -359,7 +382,7 @@ footer{font-size:14px}
       </div>
     </div>
     <div class="facts">
-      <div><strong>12 h</strong><b>en vivo conmigo</b><span>8 encuentros de 90 minutos: 1 hora de concepto y 30 minutos de práctica</span></div>
+      <div><strong>16 h</strong><b>en vivo conmigo</b><span>8 encuentros de 2 horas, con concepto y práctica en cada uno</span></div>
       <div><strong>+1</strong><b>sesión de regalo</b><span>lead magnets y newsletter, para convertir lectores en contactos</span></div>
       <div><strong>Repasos</strong><b>sesiones conmigo</b><span>para revisar tu perfil, tus posts y tus dudas</span></div>
       <div><strong>Pago</strong><b>como te quede cómodo</b><span>con tarjeta de crédito o por transferencia bancaria</span></div>
@@ -393,7 +416,11 @@ footer{font-size:14px}
   <div class="wrap lgrid">
     <div class="lr">
       <h2>Entrá a la <em>lista de espera.</em></h2>
-      <p class="soft" style="margin-top:20px">Te aviso la fecha del live, te mando el link y te guardo el precio de USD 990. No es una inscripción ni un pago.</p>
+      <div class="paths">
+        <div><b>¿Ya decidiste?</b><span>Reservá tu lugar ahora a USD 990.</span><a class="pay" href="#" data-pay>Pagar ahora</a></div>
+        <div><b>¿Lo estás pensando?</b><span>Dejá tus datos y llevate 2 regalos.</span><a class="pay ghost" href="#f">Quiero los regalos</a></div>
+      </div>
+      <p class="soft" style="margin-top:20px">Te mando la <b>guía de hooks para ejecutivos</b> y el <b>checklist de perfil de los 3 segundos</b>, te aviso la fecha del live y te guardo el precio de USD 990. No es una inscripción ni un pago.</p>
       <div class="fnote hand anno">dejá tus datos acá<svg class="draw" viewBox="0 0 180 70" aria-hidden="true"><path pathLength="1" d="M6 40 C40 64 110 62 168 26"/><path pathLength="1" d="M146 21 L170 25 L162 47"/></svg></div>
       <div id="slot">
       <form id="f" novalidate>
@@ -417,7 +444,7 @@ footer{font-size:14px}
         </label>
         <label class="ok"><input id="acepto" type="checkbox" required> Acepto recibir mails de Vero Lombardo sobre Voz Ejecutiva. Me puedo dar de baja cuando quiera.</label>
         <p class="err" id="err" hidden></p>
-        <button type="submit">Quiero mi lugar en la lista</button>
+        <button type="submit">Quiero mi lugar y los 2 regalos</button>
       </form>
     </div>
     </div>
@@ -550,6 +577,16 @@ footer{font-size:14px}
     box.append(h, p, c); c.focus();
   });
 
+  // Pago directo: link de pago con tarjeta (Stripe) a completar; sin link, abre un mail
+  const PAY_URL = "";
+  const PAY_MAIL = "mailto:hola@veronicalombardo.com?subject=" + encodeURIComponent("Quiero reservar mi lugar en Voz Ejecutiva, cohorte 2");
+  const TRANSFER_MAIL = "mailto:hola@veronicalombardo.com?subject=" + encodeURIComponent("Voz Ejecutiva cohorte 2: pago por transferencia");
+  const wirePay = root => {
+    root.querySelectorAll("[data-pay]").forEach(a => { a.href = PAY_URL || PAY_MAIL; if (PAY_URL) { a.target = "_blank"; a.rel = "noopener"; } });
+    root.querySelectorAll("[data-transfer]").forEach(a => a.href = TRANSFER_MAIL);
+  };
+  wirePay(document);
+
   const ENDPOINT = ""; // URL del formulario de tu herramienta de email (ActiveCampaign, MailerLite, etc.)
 
   const steps = [
@@ -613,7 +650,23 @@ footer{font-size:14px}
       if (!sent) { err.textContent = "No pudimos guardar tus datos. Probá de nuevo en un rato."; err.hidden = false; return; }
     }
     const slot = document.getElementById("slot");
-    slot.innerHTML = `<div class="done"><h3>Listo, ${esc(v("nombre"))}.</h3><p class="soft" style="margin-top:12px">${sent ? "Ya estás en la lista. Te escribo a " + esc(email) + " con la fecha del live." : "Esta es una vista previa: el formulario todavía no está conectado a la herramienta de email, así que tus datos no se guardaron."}</p></div>`;
+    slot.innerHTML = `<div class="ty" tabindex="-1" id="ty">
+      <span class="okk"><i>✓</i>Listo</span>
+      <h3>Estás en la lista de espera, ${esc(v("nombre"))}.</h3>
+      <p class="soft">Vas a ser de las primeras personas en saber la fecha del live. Tus 2 regalos van camino a <b>${esc(email)}</b>:</p>
+      <div class="gifts" aria-label="Guía de hooks para ejecutivos y checklist de perfil de los 3 segundos">
+        <div class="gift"><small>Voz Ejecutiva</small><strong>Guía de hooks para ejecutivos</strong></div>
+        <div class="plus" aria-hidden="true">+</div>
+        <div class="gift"><small>Voz Ejecutiva</small><strong>Checklist de perfil: los 3 segundos</strong></div>
+      </div>
+      <span class="free">LOS DOS, GRATIS</span>
+      <ul><li>✓ Revisá tu bandeja de entrada</li><li>✓ ¿No llegó en 5 minutos? Mirá en spam o promociones</li></ul>
+      <div class="up"><b>¿Ya sabés que querés entrar?</b><p>Reservá tu lugar en la cohorte 2 ahora y asegurate el precio de USD 990, en vez de USD 1.200.</p>
+        <div class="btns"><a class="pay" href="#" data-pay>Pagar con tarjeta</a><a class="pay ghost" href="#" data-transfer>Pagar por transferencia</a></div></div>
+      ${sent ? "" : '<p class="soft" style="font-size:13px">Vista previa: el formulario todavía no está conectado a la herramienta de email, así que tus datos no se guardaron.</p>'}
+    </div>`;
+    wirePay(slot);
+    document.getElementById("ty").focus();
   });
 }
 </script>
