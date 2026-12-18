@@ -1,0 +1,265 @@
+<title>Voz Ejecutiva lista de espera</title>
+<meta name="claude:search" content="Landing de lista de espera para la cohorte 2 de Voz Ejecutiva, un programa en vivo de reputación ejecutiva en LinkedIn. La persona deja su nombre, email, país, cargo y objetivo para recibir el aviso de la masterclass y el precio de lanzamiento. Estética editorial en blanco y negro con títulos serif, como una revista de negocios.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#F2F2F2;--paper:#FFFFFF;--ink:#1E1E1E;--soft:#5E5E5E;--line:#C9C9C9;--dark:#2B2B2B;--fog:#D9D9D9}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Inter Tight",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:500;line-height:1.05;margin:0}
+h1{font-size:clamp(44px,7vw,84px);letter-spacing:-.01em}
+h2{font-size:clamp(32px,4.4vw,52px)}
+h3{font-size:24px;line-height:1.2}
+em{font-style:italic}
+p{margin:0}
+a{color:inherit}
+.band{padding-block:clamp(40px,6vw,96px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.dark{background:var(--dark);color:#F2F2F2}
+.dark .soft{color:#BDBDBD}
+.soft{color:var(--soft)}
+.hero{margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + clamp(28px,4vw,56px))}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:clamp(32px,5vw,64px);font-size:15px}
+.top b{font-family:"Playfair Display",Georgia,serif;font-size:22px;font-weight:600}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,4vw,64px);align-items:stretch}
+.lead{font-size:clamp(18px,1.6vw,21px);max-width:34em;margin-top:24px}
+.meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.chip{border:1px solid #8A8A8A;border-radius:999px;padding:8px 16px;font-size:15px}
+.cta{display:inline-block;margin-top:32px;background:#F2F2F2;color:var(--dark);text-decoration:none;font-weight:600;padding:16px 28px;border-radius:999px;min-height:44px}
+.cta:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #8A8A8A;outline-offset:3px}
+.photo{position:relative;min-height:440px;border-radius:4px;overflow:hidden;background:linear-gradient(160deg,#6E6E6E 0%,#3A3A3A 55%,#232323 100%)}
+.photo::before{content:"";position:absolute;inset:auto -10% -6% 18%;height:78%;border-radius:48% 48% 0 0;background:linear-gradient(180deg,#161616,#0E0E0E)}
+.photo::after{content:"";position:absolute;left:44%;top:16%;width:22%;aspect-ratio:1;border-radius:50%;background:linear-gradient(140deg,#9C9C9C,#5A5A5A)}
+.card{position:absolute;left:16px;right:16px;bottom:16px;z-index:1;background:rgba(242,242,242,.94);color:var(--ink);border-radius:14px;padding:16px 18px;display:grid;grid-template-columns:44px 1fr;gap:4px 12px;align-items:center}
+.av{grid-row:span 2;width:44px;height:44px;border-radius:50%;background:var(--dark);color:#F2F2F2;display:grid;place-items:center;font-family:"Playfair Display",serif;font-size:20px}
+.card small{color:var(--soft);font-size:14px}
+.card p{grid-column:1/-1;font-family:"Playfair Display",serif;font-size:21px;line-height:1.25;margin-top:8px}
+.proof{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,40px)}
+.proof div{border-top:1px solid var(--line);padding-top:18px}
+.proof strong{display:block;font-family:"Playfair Display",Georgia,serif;font-size:clamp(34px,4vw,48px);font-weight:500;line-height:1}
+.proof span{display:block;margin-top:10px;color:var(--soft);font-size:16px}
+.two{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,80px)}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.steps li{display:grid;grid-template-columns:3.2em 1fr;gap:12px;padding:18px 0;border-bottom:1px solid var(--line)}
+.steps li span{font-family:"Playfair Display",serif;font-style:italic;font-size:22px;color:var(--soft)}
+.steps b{font-weight:600}
+.inc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:32px}
+.inc div{background:var(--paper);border-radius:4px;padding:22px}
+.inc h3{margin-bottom:8px}
+.fit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,3vw,40px);margin-top:32px}
+.fit ul{margin:12px 0 0;padding-left:1.1em}
+.fit li{margin:6px 0}
+.dates{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:32px}
+.dates div{border-top:2px solid #F2F2F2;padding-top:14px}
+.dates strong{display:block;font-family:"Playfair Display",serif;font-size:28px;font-weight:500}
+.price{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:32px}
+.price div{border:1px solid #6E6E6E;border-radius:4px;padding:24px}
+.price strong{display:block;font-family:"Playfair Display",serif;font-size:clamp(40px,5vw,60px);font-weight:500;line-height:1}
+.price .on{background:#F2F2F2;color:var(--ink);border-color:#F2F2F2}
+.price .on span{color:var(--soft)}
+form{background:var(--paper);border-radius:4px;padding:clamp(20px,3vw,36px);display:grid;gap:16px}
+label{display:grid;gap:6px;font-size:15px;font-weight:500}
+input,select{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:12px 14px;min-height:48px;width:100%}
+.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.ok{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:15px;color:var(--soft)}
+.ok input{width:22px;min-height:22px;height:22px;margin-top:2px;flex:none}
+button{font:inherit;font-weight:600;background:var(--dark);color:#F2F2F2;border:0;border-radius:999px;padding:16px 28px;min-height:52px;cursor:pointer}
+.done{background:var(--paper);border-radius:4px;padding:clamp(24px,4vw,48px)}
+.err{color:#9B1C1C;font-size:15px}
+details{border-bottom:1px solid var(--line);padding:18px 0}
+summary{cursor:pointer;font-family:"Playfair Display",serif;font-size:22px;list-style:none;min-height:44px;display:flex;align-items:center}
+summary::-webkit-details-marker{display:none}
+details p{margin-top:8px;color:var(--soft);max-width:44em}
+footer{font-size:14px}
+@media(max-width:860px){.hgrid,.two,.fit,.price{grid-template-columns:minmax(0,1fr)}.photo{min-height:380px}.dates{grid-template-columns:repeat(2,minmax(0,1fr))}.inc{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.proof{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:minmax(0,1fr)}}
+</style>
+
+<section class="band dark hero">
+  <div class="wrap">
+    <div class="top"><b>Vero Lombardo</b><span>Voz Ejecutiva · cohorte 2</span></div>
+    <div class="hgrid">
+      <div>
+        <h1>De ejecutiva <em>a referente.</em></h1>
+        <p class="lead soft">El programa en vivo para que tu experiencia se vea en LinkedIn: que te citen, te inviten a hablar y te reconozcan como la voz de tu tema.</p>
+        <div class="meta"><span class="chip">Arranca el miércoles 17 de febrero de 2027</span><span class="chip">8 clases en vivo</span><span class="chip">Cupo limitado</span></div>
+        <a class="cta" href="#lista">Quiero entrar a la lista de espera</a>
+      </div>
+      <div class="photo" role="img" aria-label="Espacio para la foto de Vero en traje blanco y negro">
+        <div class="card">
+          <div class="av">V</div>
+          <strong>Vero Lombardo</strong>
+          <small>@verolombardo</small>
+          <p>Saber mucho no alcanza. <em>Tiene que verse.</em></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap proof">
+    <div><strong>#1</strong><span>mundial en Favikon, categoría Employer Branding</span></div>
+    <div><strong>LinkedIn News</strong><span>destacada en la edición de América Latina</span></div>
+    <div><strong>11</strong><span>ejecutivos de 3 países en la cohorte 1, diciembre de 2026</span></div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap two">
+    <div>
+      <h2>Ocho clases, <em>un sistema tuyo.</em></h2>
+      <p class="soft" style="margin-top:20px">Cada miércoles trabajamos una parte y te llevás un entregable. Al final no tenés apuntes: tenés un proyecto de Claude que conoce tu posicionamiento, tu audiencia y tu forma de escribir.</p>
+    </div>
+    <ol class="steps" id="steps"></ol>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <h2>Qué incluye</h2>
+    <div class="inc" id="inc"></div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <h2>Para quién es</h2>
+    <div class="fit">
+      <div><h3>Es para vos si</h3><ul id="yes"></ul></div>
+      <div><h3>No es para vos si</h3><ul id="no"></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="band dark">
+  <div class="wrap">
+    <h2>Fechas y precio</h2>
+    <div class="dates" id="dates"></div>
+    <div class="price">
+      <div class="on"><span>Si te inscribís en el live</span><strong>USD 990</strong><span>Solo para la lista de espera</span></div>
+      <div><span class="soft">Precio de lista</span><strong>USD 1.190</strong><span class="soft">Desde el cierre del live</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="lista">
+  <div class="wrap two">
+    <div>
+      <h2>Entrá a la <em>lista de espera.</em></h2>
+      <p class="soft" style="margin-top:20px">Te aviso la fecha del live, te mando el link y te guardo el precio de USD 990. No es una inscripción ni un pago.</p>
+    </div>
+    <div id="slot">
+      <form id="f" novalidate>
+        <div class="row">
+          <label>Nombre<input id="nombre" name="nombre" autocomplete="given-name" required></label>
+          <label>Email<input id="email" name="email" type="email" autocomplete="email" required></label>
+        </div>
+        <div class="row">
+          <label>País<input id="pais" name="pais" autocomplete="country-name" required></label>
+          <label>Cargo<input id="cargo" name="cargo" autocomplete="organization-title" placeholder="Ej.: directora de Finanzas"></label>
+        </div>
+        <label>Tu perfil de LinkedIn (opcional)<input id="linkedin" name="linkedin" type="url" placeholder="linkedin.com/in/…"></label>
+        <label>¿Qué querés lograr en LinkedIn?
+          <select id="objetivo" name="objetivo" required>
+            <option value="">Elegí una opción</option>
+            <option>Que me citen y me consulten por mi tema</option>
+            <option>Que me inviten a hablar en eventos</option>
+            <option>Ser Top Voice o creadora destacada</option>
+            <option>Ordenar mi perfil y empezar a publicar</option>
+          </select>
+        </label>
+        <label class="ok"><input id="acepto" type="checkbox" required> Acepto recibir mails de Vero Lombardo sobre Voz Ejecutiva. Me puedo dar de baja cuando quiera.</label>
+        <p class="err" id="err" hidden></p>
+        <button type="submit">Quiero mi lugar en la lista</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <h2>Preguntas frecuentes</h2>
+    <div id="faq" style="margin-top:16px"></div>
+  </div>
+</section>
+
+<footer class="band dark"><div class="wrap">Vero Lombardo · Voz Ejecutiva · <a href="https://www.instagram.com/verolombardo/">@verolombardo</a></div></footer>
+
+<script>
+{
+  const ENDPOINT = ""; // URL del formulario de tu herramienta de email (ActiveCampaign, MailerLite, etc.)
+
+  const steps = [
+    ["Posicionamiento", "de qué querés ser referente y para quién"],
+    ["Perfil", "cómo lo lee LinkedIn y cómo dejarlo listo"],
+    ["Contenido", "ejes, ganchos y la estructura de cada post"],
+    ["Interacción y red", "comentarios y tu lista de engagement"],
+    ["Sistema y agenda", "cómo sostenerlo con poco tiempo"],
+    ["Métricas y reputación", "qué medir y qué ignorar"],
+    ["Qué funcionó", "revisión en vivo de tus posts"],
+    ["Qué sigue", "tu plan para los próximos 90 días"]
+  ];
+  const inc = [
+    ["8 clases en vivo", "Los miércoles por Google Meet. Quedan grabadas."],
+    ["Tu proyecto de Claude", "Prompt maestro, optimizador de perfil y skills para escribir posts con tu voz."],
+    ["Challenge de 30 días", "Para publicar con constancia apenas termina el programa."],
+    ["Grupo de la cohorte", "Para dudas y feedback de tu perfil y tus posts."]
+  ];
+  const yes = [
+    "Tenés años de experiencia y un tema que dominás",
+    "Querés que te citen, te consulten o te inviten a hablar",
+    "Publicás poco o sin plan, y sentís que tu perfil no te representa",
+    "Querés un sistema que puedas sostener, no un empujón de una semana"
+  ];
+  const no = [
+    "Buscás trabajo y querés que te contacten recruiters",
+    "Querés vender o prospectar por mensaje privado",
+    "Buscás trucos para viralizar sin tener algo para decir"
+  ];
+  const dates = [
+    ["Hoy", "lista de espera abierta"],
+    ["27 ene", "masterclass gratuita en vivo"],
+    ["12 feb", "cierre de inscripciones"],
+    ["17 feb", "clase 1 de la cohorte 2"]
+  ];
+  const faq = [
+    ["¿Es para buscar trabajo?", "No. Es para construir autoridad: que te reconozcan por tu tema, te citen y te inviten. El perfil que armamos también ayuda en una búsqueda, pero no es el foco."],
+    ["¿Necesito saber usar Claude?", "No. En la clase 1 armamos tu proyecto paso a paso, con guías escritas para cada parte."],
+    ["¿Qué pasa si falto a una clase?", "Todas quedan grabadas y el material de cada clase queda en el campus."],
+    ["¿Es solo para mujeres?", "El programa está pensado para mujeres ejecutivas, pero no cerramos la puerta a nadie que se identifique con el recorrido."],
+    ["¿Cómo se paga?", "Te contamos las opciones de pago en el live. Estar en la lista no te compromete a nada."]
+  ];
+
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const roman = ["i","ii","iii","iv","v","vi","vii","viii"];
+  document.getElementById("steps").innerHTML = steps.map((s, i) => `<li><span>${roman[i]}</span><div><b>${esc(s[0])}</b><br><span style="font:inherit;color:var(--soft);font-style:normal">${esc(s[1])}</span></div></li>`).join("");
+  document.getElementById("inc").innerHTML = inc.map(x => `<div><h3>${esc(x[0])}</h3><p class="soft">${esc(x[1])}</p></div>`).join("");
+  document.getElementById("yes").innerHTML = yes.map(x => `<li>${esc(x)}</li>`).join("");
+  document.getElementById("no").innerHTML = no.map(x => `<li>${esc(x)}</li>`).join("");
+  document.getElementById("dates").innerHTML = dates.map(d => `<div><strong>${esc(d[0])}</strong><span class="soft">${esc(d[1])}</span></div>`).join("");
+  document.getElementById("faq").innerHTML = faq.map(q => `<details><summary>${esc(q[0])}</summary><p>${esc(q[1])}</p></details>`).join("");
+
+  const f = document.getElementById("f");
+  const err = document.getElementById("err");
+  f.addEventListener("submit", async e => {
+    e.preventDefault();
+    const v = id => document.getElementById(id).value.trim();
+    const email = v("email");
+    if (!v("nombre") || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email) || !v("pais") || !v("objetivo") || !document.getElementById("acepto").checked) {
+      err.textContent = "Completá nombre, un email válido, país y objetivo, y aceptá recibir los mails.";
+      err.hidden = false;
+      return;
+    }
+    err.hidden = true;
+    let sent = false;
+    if (ENDPOINT) {
+      try { const r = await fetch(ENDPOINT, { method: "POST", body: new FormData(f) }); sent = r.ok; } catch (x) { sent = false; }
+      if (!sent) { err.textContent = "No pudimos guardar tus datos. Probá de nuevo en un rato."; err.hidden = false; return; }
+    }
+    const slot = document.getElementById("slot");
+    slot.innerHTML = `<div class="done"><h3>Listo, ${esc(v("nombre"))}.</h3><p class="soft" style="margin-top:12px">${sent ? "Ya estás en la lista. Te escribo a " + esc(email) + " con la fecha del live." : "Esta es una vista previa: el formulario todavía no está conectado a la herramienta de email, así que tus datos no se guardaron."}</p></div>`;
+  });
+}
+</script>
