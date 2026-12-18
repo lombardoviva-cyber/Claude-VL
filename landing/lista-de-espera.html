@@ -85,8 +85,15 @@ a{color:inherit}
 .hero h1 em{color:var(--lime)}
 .cta{display:inline-block;margin-top:32px;background:var(--lime);color:var(--dark);text-decoration:none;font-weight:600;padding:16px 28px;border-radius:999px;min-height:44px}
 .cta:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #8A8A8A;outline-offset:3px}
-.side{margin-top:4px;width:100%;max-width:480px;height:auto;display:block;-webkit-mask-image:linear-gradient(90deg,transparent,#000 22%,#000 78%,transparent),linear-gradient(180deg,transparent,#000 12%,#000 68%,transparent 96%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,#000 22%,#000 78%,transparent),linear-gradient(180deg,transparent,#000 12%,#000 68%,transparent 96%);mask-composite:intersect}
-.gris{background:#62625F;color:#F2F2F2}
+.gris{background:#4F4F4E;color:#F2F2F2}
+.gris .fnote{margin:18px 0 10px}
+.gris .fnote svg{transform:rotate(70deg);width:80px}
+.lphoto{display:block;-webkit-mask-image:linear-gradient(180deg,transparent,#000 9%);mask-image:linear-gradient(180deg,transparent,#000 9%);width:calc(100% + 2*max(5vw,16px));max-width:none;height:auto;margin:40px calc(-1*max(5vw,16px)) calc(-1*clamp(40px,6vw,96px))}
+@media(min-width:1100px){
+.gris{background:#6E6D6A url(img/lista-bg.jpg) left -80px bottom/auto 100% no-repeat;min-height:clamp(940px,72vw,1180px)}
+.lgrid{display:flex;justify-content:flex-end}
+.lr{width:min(520px,42vw)}
+.lphoto{display:none}}
 .gris form{color:var(--ink)}
 .gris .soft{color:#ECECEC}
 .gris .fnote{color:var(--lime)}
@@ -226,14 +233,12 @@ footer{font-size:14px}
 </section>
 
 <section class="band gris" id="lista">
-  <div class="wrap two">
-    <div>
+  <div class="wrap lgrid">
+    <div class="lr">
       <h2>Entrá a la <em>lista de espera.</em></h2>
       <p class="soft" style="margin-top:20px">Te aviso la fecha del live, te mando el link y te guardo el precio de USD 990. No es una inscripción ni un pago.</p>
       <div class="fnote hand anno">dejá tus datos acá<svg class="draw" viewBox="0 0 180 70" aria-hidden="true"><path pathLength="1" d="M6 40 C40 64 110 62 168 26"/><path pathLength="1" d="M146 21 L170 25 L162 47"/></svg></div>
-      <img class="side" src="img/vero-banco.jpg" alt="Vero Lombardo sentada en un banco alto con una laptop, con traje de cuero negro" loading="lazy">
-    </div>
-    <div id="slot">
+      <div id="slot">
       <form id="f" novalidate>
         <div class="row">
           <label>Nombre<input id="nombre" name="nombre" autocomplete="given-name" required></label>
@@ -258,6 +263,8 @@ footer{font-size:14px}
         <button type="submit">Quiero mi lugar en la lista</button>
       </form>
     </div>
+    </div>
+    <img class="lphoto" src="img/vero-banco.jpg" alt="Vero Lombardo sentada en un banco alto con una laptop, con traje de cuero negro" loading="lazy">
   </div>
 </section>
 
