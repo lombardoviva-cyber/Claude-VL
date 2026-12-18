@@ -1,5 +1,5 @@
 <title>Voz Ejecutiva lista de espera</title>
-<meta name="claude:search" content="Landing de lista de espera para la cohorte 2 de Voz Ejecutiva, un programa en vivo de reputación ejecutiva en LinkedIn. La persona deja su nombre, email, país, cargo y objetivo para recibir el aviso de la masterclass y el precio de lanzamiento. Estética editorial en blanco y negro con acentos verde lima y títulos serif, como una revista de negocios.">
+<meta name="claude:search" content="Landing de lista de espera para la cohorte 2 de Voz Ejecutiva, el programa en vivo de Vero Lombardo para que founders, CEOs y directores construyan reputación en LinkedIn. Muestra su trayectoria como estratega de comunicación, sus logros de 2026, sus servicios para empresas y un formulario para recibir el aviso de la masterclass y el precio de lanzamiento. Estética editorial en blanco y negro con acentos verde lima y títulos serif, como una revista de negocios.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Inter+Tight:wght@400;500;600&family=Caveat:wght@600&display=swap" rel="stylesheet">
@@ -39,9 +39,38 @@ a{color:inherit}
 .hl{position:relative;z-index:0;white-space:nowrap}
 .hl svg{position:absolute;z-index:-1;left:-3%;width:106%;height:.5em;bottom:-.02em;color:var(--lime)}
 .hl .draw{stroke-width:14;opacity:.95}
-.hnote{position:absolute;left:47%;top:17%;color:var(--lime);font-size:clamp(26px,2.4vw,34px);transform:rotate(-4deg);width:12em}
-.hnote svg{display:block;width:5.2em;height:2.9em;margin:4px 0 0 4.2em}
 .hero-m{display:none}
+.badge{display:inline-flex;align-items:center;gap:14px;margin-top:40px;text-decoration:none;color:#fff;border-top:1px solid rgba(255,255,255,.35);padding-top:18px}
+.badge svg{width:34px;height:34px;flex:none;color:#fff}
+.badge b{display:block;font-weight:600;font-size:17px}
+.badge small{display:block;font-size:14px;color:#ECECEC}
+.eyebrow{font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--soft);margin-bottom:20px}
+.dark .eyebrow{color:#BDBDBD}
+.logos{padding-bottom:clamp(40px,5vw,72px)}
+.marquee{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.track{list-style:none;margin:0;padding:0;display:flex;align-items:center;width:max-content;animation:roll 45s linear infinite}
+.marquee:hover .track{animation-play-state:paused}
+.track li{margin-right:clamp(40px,6vw,88px);display:flex;align-items:center;height:48px}
+.track img{width:auto;opacity:.5}
+.wm{font-weight:600;font-size:clamp(22px,2.2vw,28px);letter-spacing:-.02em;color:#8A8A8A;white-space:nowrap}
+@keyframes roll{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.track{animation:none;flex-wrap:wrap;width:auto;justify-content:center;padding-inline:16px}.track li[aria-hidden]{display:none}}
+.ul.ink svg{color:var(--ink)}
+.wins{list-style:none;margin:0;padding:0}
+.wins li{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:16px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--line)}
+.wins strong{font-family:"Playfair Display",Georgia,serif;font-weight:500;font-size:22px;line-height:1.15}
+.wins span{color:var(--soft)}
+.wins .circ{color:var(--ink);font-size:30px}
+.social{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px}
+.social a,.social .soon{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:500}
+.social svg{width:20px;height:20px;flex:none}
+.social .soon{color:var(--soft)}
+.dark .social .soon{color:#BDBDBD}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px;margin:32px 0 8px}
+.svc div{border:1px solid #6E6E6E;border-radius:4px;padding:22px}
+.svc h3{margin-bottom:8px;font-size:22px}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 24px}
+.foot .social{margin-top:0}
 .circ{position:relative;display:inline-block}
 .circ svg{position:absolute;inset:-28% -34% -30% -30%;width:164%;height:158%;stroke-width:2.6}
 .lead{font-size:clamp(18px,1.6vw,21px);max-width:34em;margin-top:24px}
@@ -51,10 +80,6 @@ a{color:inherit}
 .cta{display:inline-block;margin-top:32px;background:var(--lime);color:var(--dark);text-decoration:none;font-weight:600;padding:16px 28px;border-radius:999px;min-height:44px}
 .cta:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #8A8A8A;outline-offset:3px}
 .side{margin-top:28px;width:100%;max-width:420px;aspect-ratio:4/5;object-fit:cover;object-position:center 30%;border-radius:4px;display:block}
-.proof{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,40px)}
-.proof div{border-top:1px solid var(--line);padding-top:18px}
-.proof strong{display:block;font-family:"Playfair Display",Georgia,serif;font-size:clamp(34px,4vw,48px);font-weight:500;line-height:1}
-.proof div>span{display:block;margin-top:10px;color:var(--soft);font-size:16px}
 .two{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,80px)}
 .steps{list-style:none;margin:0;padding:0;display:grid;gap:0}
 .steps li{display:grid;grid-template-columns:3.2em 1fr;gap:12px;padding:18px 0;border-bottom:1px solid var(--line)}
@@ -94,40 +119,61 @@ summary{cursor:pointer;font-family:"Playfair Display",serif;font-size:22px;list-
 summary::-webkit-details-marker{display:none}
 details p{margin-top:8px;color:var(--soft);max-width:44em}
 footer{font-size:14px}
-@media(max-width:1100px){.hnote{display:none}}
 @media(max-width:860px){.hero{min-height:0;padding-bottom:0;background:#5E6062}.stage{display:none}.hcopy{max-width:none}
 .hero-m{display:block;position:relative;margin:24px calc(-1*max(5vw,16px)) 0}
 .hero-m img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 15%;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 18%);mask-image:linear-gradient(180deg,transparent 0,#000 18%)}
-.hero-m .hand{position:absolute;left:max(5vw,16px);top:16%;z-index:1;color:var(--lime);font-size:26px;transform:rotate(-5deg);width:5.4em}
-.hero-m .hand svg{display:block;width:3em;height:2em;margin:2px 0 0 2.2em}
 .fnote svg{transform:rotate(70deg);width:80px}
 .two,.fit,.price{grid-template-columns:minmax(0,1fr)}.side{max-width:none}.dates{grid-template-columns:repeat(2,minmax(0,1fr))}.inc{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:560px){.proof{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.wins li{grid-template-columns:minmax(0,1fr);gap:2px}.row{grid-template-columns:minmax(0,1fr)}}
 </style>
 
 <section class="band hero">
   <div class="stage" role="img" aria-label="Vero Lombardo de pie, con traje negro, en un estudio de fondo gris"></div>
-  <div class="hnote hand anno">#1 del mundo en Favikon<svg class="draw" viewBox="0 0 160 90" aria-hidden="true"><path pathLength="1" d="M6 20 C50 4 110 10 148 62"/><path pathLength="1" d="M126 58 L149 65 L153 41"/></svg></div>
   <div class="wrap">
     <div class="top"><b>Vero Lombardo</b><span>Voz Ejecutiva · cohorte 2</span></div>
     <div class="hcopy">
       <h1>De ejecutiva <em>a <span class="ul anno">referente.<svg class="draw" viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M5 18 C70 9 150 6 295 12"/><path pathLength="1" d="M40 26 C120 19 200 18 262 22"/></svg></span></em></h1>
-      <p class="lead soft">El programa en vivo para que tu experiencia se vea en LinkedIn: que te citen, te inviten a hablar y te reconozcan como la voz de tu tema.</p>
+      <p class="lead soft">El programa en vivo para founders, CEOs y directores. Para que tu experiencia se vea en LinkedIn: que te citen, te inviten a hablar y te reconozcan como la voz de tu tema.</p>
       <div class="meta"><span class="chip">Arranca el miércoles 17 de febrero de 2027</span><span class="chip">8 clases en vivo</span><span class="chip">Cupo limitado</span></div>
       <a class="cta" href="#lista">Quiero entrar a la lista de espera</a>
+      <a class="badge" href="https://www.linkedin.com/in/vero-lombardo/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg><span><b>Top Creator #1 en LinkedIn</b><small>Communication Skills y Employer Branding · Favikon 2026</small></span></a>
     </div>
     <div class="hero-m anno">
-      <div class="hand">#1 del mundo en Favikon<svg class="draw" viewBox="0 0 160 90" aria-hidden="true"><path pathLength="1" d="M6 20 C50 4 110 10 148 62"/><path pathLength="1" d="M126 58 L149 65 L153 41"/></svg></div>
       <img src="img/vero-hero.jpg" alt="Vero Lombardo de pie, con traje negro, en un estudio de fondo gris">
     </div>
   </div>
 </section>
 
-<section class="band">
-  <div class="wrap proof">
-    <div><strong><span class="circ anno">#1<svg class="draw" viewBox="0 0 200 100" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M104 8 C50 4 6 24 8 52 C10 82 70 96 120 92 C170 88 196 66 192 42 C188 18 150 6 92 12 C78 14 66 18 58 22"/></svg></span></strong><span>mundial en Favikon, categoría Employer Branding</span></div>
-    <div><strong>LinkedIn News</strong><span>destacada en la edición de América Latina</span></div>
-    <div><strong>11</strong><span>ejecutivos de 3 países en la cohorte 1, diciembre de 2026</span></div>
+<section class="band logos" aria-labelledby="lg">
+  <div class="wrap"><p class="eyebrow" id="lg">Estratega de comunicación y marca empleadora para</p></div>
+  <div class="marquee"><ul class="track"><li><img src="img/logos/apple.svg" alt="Apple" style="height:34px"></li><li><img src="img/logos/unilever.svg" alt="Unilever" style="height:44px"></li><li><span class="wm">Walmart</span></li><li><span class="wm">AB InBev</span></li><li><span class="wm">MetLife</span></li><li><span class="wm">PedidosYa</span></li><li><span class="wm">Grupo Falabella</span></li><li><span class="wm">Alsea</span></li><li><span class="wm">Quilmes</span></li><li><span class="wm">Telecom</span></li><li aria-hidden="true"><img src="img/logos/apple.svg" alt="" style="height:34px"></li><li aria-hidden="true"><img src="img/logos/unilever.svg" alt="" style="height:44px"></li><li aria-hidden="true"><span class="wm">Walmart</span></li><li aria-hidden="true"><span class="wm">AB InBev</span></li><li aria-hidden="true"><span class="wm">MetLife</span></li><li aria-hidden="true"><span class="wm">PedidosYa</span></li><li aria-hidden="true"><span class="wm">Grupo Falabella</span></li><li aria-hidden="true"><span class="wm">Alsea</span></li><li aria-hidden="true"><span class="wm">Quilmes</span></li><li aria-hidden="true"><span class="wm">Telecom</span></li></ul></div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap two">
+    <div>
+      <h2>Le di voz a marcas y a ejecutivos. <em>La mía quedó en <span class="ul ink anno">borrador.<svg class="draw" viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M5 18 C70 9 150 6 295 12"/><path pathLength="1" d="M40 26 C120 19 200 18 262 22"/></svg></span></em></h2>
+      <p class="soft" style="margin-top:20px">Durante 30 años estuve detrás de la comunicación de empresas como Apple, Unilever y Walmart, y de lo que decían sus líderes. Mis ideas vivían en presentaciones internas que nadie veía afuera.</p>
+      <p class="soft" style="margin-top:14px">Desde enero de 2026 las publico en LinkedIn. Lo que enseño en Voz Ejecutiva es el sistema que usé este año.</p>
+      <div class="social">
+        <a href="https://www.linkedin.com/in/vero-lombardo/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>LinkedIn</a>
+        <a href="https://puntobridge.substack.com/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22.539 8.242H1.46V5.406h21.08v2.836zM1.46 10.812V24L12 18.11 22.54 24V10.812H1.46zM22.54 0H1.46v2.836h21.08V0z"/></svg>Newsletter Punto BRIDGE</a>
+        <span class="soon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.6" cy="6.4" r="1.3" fill="currentColor"/></svg>Instagram · muy pronto</span>
+      </div>
+    </div>
+    <div>
+      <p class="eyebrow">Lo que pasó en 2026</p>
+      <ul class="wins">
+        <li><strong><span class="circ anno">#1<svg class="draw" viewBox="0 0 200 100" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M104 8 C50 4 6 24 8 52 C10 82 70 96 120 92 C170 88 196 66 192 42 C188 18 150 6 92 12 C78 14 66 18 58 22"/></svg></span></strong><span>mundial en Favikon en Employer Branding en LinkedIn</span></li>
+        <li><strong>Top Creator</strong><span>global de habla hispana en Communication Skills y Employer Branding</span></li>
+        <li><strong>LinkedIn News</strong><span>destacada en la edición de América Latina</span></li>
+        <li><strong>165 posts</strong><span>publicados de enero a diciembre</span></li>
+        <li><strong>Keynote internacional</strong><span>en CONCIN 2026, República Dominicana</span></li>
+        <li><strong>Speaker</strong><span>masterclass “Tu voz ejecutiva en LinkedIn” en Speakhers y clase de marca personal en Startup at School</span></li>
+        <li><strong>Punto BRIDGE</strong><span>mi newsletter, y el reporte “Latinoamérica en el Future of Jobs 2027”</span></li>
+        <li><strong>11 ejecutivos</strong><span>de 3 países en la cohorte 1 de este programa</span></li>
+      </ul>
+    </div>
   </div>
 </section>
 
@@ -205,14 +251,30 @@ footer{font-size:14px}
   </div>
 </section>
 
-<section class="band" style="padding-top:0">
+<section class="band dark" id="empresas">
+  <div class="wrap">
+    <p class="eyebrow">Además, para empresas</p>
+    <h2>Llevo esto a <em>tu equipo.</em></h2>
+    <div class="svc"><div><h3>Employee advocacy</h3><p class="soft">Que tus colaboradores cuenten la empresa en LinkedIn, con guía, contenido y medición.</p></div><div><h3>Posicionamiento ejecutivo</h3><p class="soft">Para el CEO y el equipo directivo: tema, perfil y agenda de contenido de cada líder.</p></div><div><h3>Capacitación en LinkedIn corporativo</h3><p class="soft">Talleres para equipos que necesitan usar LinkedIn con criterio y en nombre de la marca.</p></div><div><h3>Comunicación interna y marca empleadora</h3><p class="soft">Con el Método BRIDGE: que la empresa sea elegida por lo que es, no solo por lo que paga.</p></div><div><h3>Keynotes y talleres</h3><p class="soft">Charlas para eventos y equipos sobre voz ejecutiva, marca empleadora e IA.</p></div></div>
+    <a class="cta" href="mailto:hola@veronicalombardo.com?subject=Programas%20para%20empresas">Escribime para tu empresa</a>
+  </div>
+</section>
+
+<section class="band">
   <div class="wrap">
     <h2>Preguntas frecuentes</h2>
     <div id="faq" style="margin-top:16px"></div>
   </div>
 </section>
 
-<footer class="band dark"><div class="wrap">Vero Lombardo · Voz Ejecutiva · <a href="https://www.instagram.com/verolombardo/">@verolombardo</a></div></footer>
+<footer class="band dark"><div class="wrap foot">
+  <span>Vero Lombardo · Voz Ejecutiva</span>
+  <nav class="social" aria-label="Redes">
+    <a href="https://www.linkedin.com/in/vero-lombardo/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>LinkedIn</a>
+    <a href="https://puntobridge.substack.com/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22.539 8.242H1.46V5.406h21.08v2.836zM1.46 10.812V24L12 18.11 22.54 24V10.812H1.46zM22.54 0H1.46v2.836h21.08V0z"/></svg>Punto BRIDGE</a>
+    <span class="soon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.6" cy="6.4" r="1.3" fill="currentColor"/></svg>Instagram · muy pronto</span>
+  </nav>
+</div></footer>
 
 <script>
 {
@@ -239,7 +301,7 @@ footer{font-size:14px}
     ["Grupo de la cohorte", "Para dudas y feedback de tu perfil y tus posts."]
   ];
   const yes = [
-    "Tenés años de experiencia y un tema que dominás",
+    "Sos founder, CEO, director o directora y tenés un tema que dominás",
     "Querés que te citen, te consulten o te inviten a hablar",
     "Publicás poco o sin plan, y sentís que tu perfil no te representa",
     "Querés un sistema que puedas sostener, no un empujón de una semana"
@@ -259,7 +321,7 @@ footer{font-size:14px}
     ["¿Es para buscar trabajo?", "No. Es para construir autoridad: que te reconozcan por tu tema, te citen y te inviten. El perfil que armamos también ayuda en una búsqueda, pero no es el foco."],
     ["¿Necesito saber usar Claude?", "No. En la clase 1 armamos tu proyecto paso a paso, con guías escritas para cada parte."],
     ["¿Qué pasa si falto a una clase?", "Todas quedan grabadas y el material de cada clase queda en el campus."],
-    ["¿Es solo para mujeres?", "El programa está pensado para mujeres ejecutivas, pero no cerramos la puerta a nadie que se identifique con el recorrido."],
+    ["¿Para quién es?", "Para founders, CEOs, directoras y directores que ya tienen trayectoria y quieren que se vea. Si tu empresa quiere hacerlo con todo el equipo, mirá los programas para empresas."],
     ["¿Cómo se paga?", "Te contamos las opciones de pago en el live. Estar en la lista no te compromete a nada."]
   ];
 
