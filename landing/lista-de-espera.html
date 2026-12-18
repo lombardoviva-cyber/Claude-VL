@@ -74,12 +74,30 @@ dialog.nl::backdrop{background:rgba(20,20,20,.62)}
 .dark .eyebrow{color:#BDBDBD}
 .logos{padding-bottom:clamp(40px,5vw,72px)}
 .marquee{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
-.track{list-style:none;margin:0;padding:0;display:flex;align-items:center;width:max-content;animation:roll 45s linear infinite}
+.track{list-style:none;margin:0;padding:0;display:flex;align-items:center;width:max-content;animation:roll 90s linear infinite}
 .marquee:hover .track{animation-play-state:paused}
 .track li{margin-right:clamp(40px,6vw,88px);display:flex;align-items:center;height:48px}
-.track img{width:auto;opacity:.5}
+.track img{width:auto;opacity:.55;filter:grayscale(1)}
+.track li{transition:opacity .2s}
 .wm{font-weight:600;font-size:clamp(22px,2.2vw,28px);letter-spacing:-.02em;color:#8A8A8A;white-space:nowrap}
 @keyframes roll{to{transform:translateX(-50%)}}
+.micro{margin-top:12px;font-size:14px;color:#E4E4E4}
+.close .micro{color:var(--soft)}
+.tlink{display:inline-block;margin-top:8px;color:var(--lime);font-weight:600;text-underline-offset:3px}
+.cta.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink);padding:14px 26px}
+.plabel{display:block;margin-bottom:22px}
+.price .on strong{margin-bottom:16px}
+.pcta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;margin-top:8px}
+.pcta span{color:#BDBDBD;font-size:15px;max-width:42ch;margin-top:32px}
+.close{text-align:center}.close h2{max-width:18ch;margin-inline:auto}
+.fit li::marker{content:none}.fit ul{list-style:none;padding:0}
+.fit li{position:relative;padding-left:28px}
+.fit li::before{position:absolute;left:0;top:0;font-weight:700}
+#yes li::before{content:"✓";color:#3C8C2C}#no li::before{content:"✕";color:#A33}
+.sticky{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:40;display:flex;align-items:center;gap:16px;background:var(--dark);color:#F2F2F2;border-radius:999px;padding:8px 8px 8px 20px;box-shadow:0 8px 30px rgba(0,0,0,.25);font-size:14px;max-width:calc(100% - 32px)}
+.sticky a{background:var(--lime);color:var(--dark);font-weight:600;text-decoration:none;border-radius:999px;padding:12px 20px;white-space:nowrap;min-height:44px;display:flex;align-items:center}
+@media(max-width:560px){.sticky span{display:none}.sticky{padding:6px;left:16px;right:16px;transform:none;justify-content:center}.sticky a{flex:1;justify-content:center}}
+
 @media(prefers-reduced-motion:reduce){.track{animation:none;flex-wrap:wrap;width:auto;justify-content:center;padding-inline:16px}.track li[aria-hidden]{display:none}}
 .ul.ink svg{color:var(--ink)}
 .wins{list-style:none;margin:0;padding:0}
@@ -140,6 +158,7 @@ dialog.nl::backdrop{background:rgba(20,20,20,.62)}
 .plus{font-size:26px;text-align:center}
 .free{justify-self:start;background:var(--lime);border-radius:99px;padding:4px 12px;font-weight:700;font-size:13px;letter-spacing:.06em}
 .ty ul{list-style:none;margin:0;padding:0;display:grid;gap:4px;color:var(--soft)}
+.dl{display:flex;flex-wrap:wrap;gap:10px}
 .up{background:var(--dark);color:#F2F2F2;border-radius:6px;padding:20px;display:grid;gap:10px}
 .up p{color:#DADADA}
 .up .btns{display:flex;flex-wrap:wrap;gap:10px}
@@ -274,6 +293,7 @@ footer{font-size:14px}
       <p class="lead2 soft">Voz Ejecutiva es el programa para founders, CEOs y directores: en 8 encuentros en vivo armás tu posicionamiento, tu perfil y un sistema de contenido con IA para lograrlo.</p>
       <div class="meta"><span class="chip">Arranca el miércoles 17 de febrero de 2027</span><span class="chip">8 clases en vivo</span><span class="chip">Cupo limitado</span></div>
       <a class="cta" href="#lista">Quiero entrar a la lista de espera</a>
+      <p class="micro">Gratis y sin compromiso · te llevás 2 regalos</p>
     </div>
     <div class="hero-m anno">
       <img src="img/vero-hero.jpg" alt="Vero Lombardo de pie, con traje negro, en un estudio de fondo gris">
@@ -283,13 +303,13 @@ footer{font-size:14px}
 </section>
 
 <section class="band logos" aria-labelledby="lg">
-  <div class="wrap"><p class="eyebrow" id="lg">Estratega de comunicación y marca empleadora para</p></div>
-  <div class="marquee"><ul class="track"><li><img src="img/logos/apple.svg" alt="Apple" style="height:34px"></li><li><img src="img/logos/unilever.svg" alt="Unilever" style="height:44px"></li><li><span class="wm">Walmart</span></li><li><span class="wm">AB InBev</span></li><li><span class="wm">MetLife</span></li><li><span class="wm">PedidosYa</span></li><li><span class="wm">Grupo Falabella</span></li><li><span class="wm">Alsea</span></li><li><span class="wm">Quilmes</span></li><li><span class="wm">Telecom</span></li><li aria-hidden="true"><img src="img/logos/apple.svg" alt="" style="height:34px"></li><li aria-hidden="true"><img src="img/logos/unilever.svg" alt="" style="height:44px"></li><li aria-hidden="true"><span class="wm">Walmart</span></li><li aria-hidden="true"><span class="wm">AB InBev</span></li><li aria-hidden="true"><span class="wm">MetLife</span></li><li aria-hidden="true"><span class="wm">PedidosYa</span></li><li aria-hidden="true"><span class="wm">Grupo Falabella</span></li><li aria-hidden="true"><span class="wm">Alsea</span></li><li aria-hidden="true"><span class="wm">Quilmes</span></li><li aria-hidden="true"><span class="wm">Telecom</span></li></ul></div>
+  <div class="wrap"><p class="eyebrow" id="lg">30 años de comunicación estratégica · +60 multinacionales, entre ellas</p></div>
+  <div class="marquee"><ul class="track"><li><img src="img/logos/apple.png" alt="Apple" style="height:44px" loading="lazy" decoding="async"></li><li><img src="img/logos/unilever.png" alt="Unilever" style="height:44px" loading="lazy" decoding="async"></li><li><img src="img/logos/walmart.png" alt="Walmart" style="height:26px" loading="lazy" decoding="async"></li><li><img src="img/logos/samsung.png" alt="Samsung" style="height:22px" loading="lazy" decoding="async"></li><li><img src="img/logos/mcdonalds.png" alt="McDonald's" style="height:44px" loading="lazy" decoding="async"></li><li><img src="img/logos/hp.png" alt="HP" style="height:44px" loading="lazy" decoding="async"></li><li><img src="img/logos/metlife.png" alt="MetLife" style="height:24px" loading="lazy" decoding="async"></li><li><img src="img/logos/asics.png" alt="ASICS" style="height:30px" loading="lazy" decoding="async"></li><li><img src="img/logos/aon.png" alt="Aon" style="height:42px" loading="lazy" decoding="async"></li><li><img src="img/logos/akzonobel.png" alt="AkzoNobel" style="height:22px" loading="lazy" decoding="async"></li><li><img src="img/logos/puig.png" alt="Puig" style="height:23px" loading="lazy" decoding="async"></li><li><img src="img/logos/bat.png" alt="BAT" style="height:34px" loading="lazy" decoding="async"></li><li><img src="img/logos/pedidosya.png" alt="PedidosYa" style="height:25px" loading="lazy" decoding="async"></li><li><img src="img/logos/falabella.png" alt="Falabella" style="height:37px" loading="lazy" decoding="async"></li><li><img src="img/logos/sodimac.png" alt="Sodimac" style="height:22px" loading="lazy" decoding="async"></li><li><img src="img/logos/alsea.png" alt="Alsea" style="height:34px" loading="lazy" decoding="async"></li><li><img src="img/logos/cerveceria-quilmes.png" alt="Cervecería y Maltería Quilmes" style="height:32px" loading="lazy" decoding="async"></li><li><img src="img/logos/telecom.png" alt="Telecom" style="height:23px" loading="lazy" decoding="async"></li><li><img src="img/logos/banco-galicia.png" alt="Banco Galicia" style="height:26px" loading="lazy" decoding="async"></li><li><img src="img/logos/ternium.png" alt="Ternium" style="height:30px" loading="lazy" decoding="async"></li><li><img src="img/logos/bairesdev.png" alt="BairesDev" style="height:22px" loading="lazy" decoding="async"></li><li><img src="img/logos/farmacity.png" alt="Farmacity" style="height:25px" loading="lazy" decoding="async"></li><li><img src="img/logos/dia.png" alt="Dia" style="height:30px" loading="lazy" decoding="async"></li><li><img src="img/logos/molinos.png" alt="Molinos" style="height:40px" loading="lazy" decoding="async"></li><li><img src="img/logos/molinos-agro.png" alt="Molinos Agro" style="height:33px" loading="lazy" decoding="async"></li><li><img src="img/logos/perez-companc.png" alt="Grupo Perez Companc" style="height:40px" loading="lazy" decoding="async"></li><li><img src="img/logos/pluspetrol.png" alt="Pluspetrol" style="height:32px" loading="lazy" decoding="async"></li><li><img src="img/logos/grupo-penaflor.png" alt="Grupo Peñaflor" style="height:22px" loading="lazy" decoding="async"></li><li><img src="img/logos/msu-energy.png" alt="MSU Energy" style="height:30px" loading="lazy" decoding="async"></li><li><img src="img/logos/metrogas.png" alt="Metrogas" style="height:31px" loading="lazy" decoding="async"></li><li><img src="img/logos/mega.png" alt="Compañía Mega" style="height:25px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/apple.png" alt="" style="height:44px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/unilever.png" alt="" style="height:44px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/walmart.png" alt="" style="height:26px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/samsung.png" alt="" style="height:22px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/mcdonalds.png" alt="" style="height:44px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/hp.png" alt="" style="height:44px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/metlife.png" alt="" style="height:24px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/asics.png" alt="" style="height:30px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/aon.png" alt="" style="height:42px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/akzonobel.png" alt="" style="height:22px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/puig.png" alt="" style="height:23px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/bat.png" alt="" style="height:34px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/pedidosya.png" alt="" style="height:25px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/falabella.png" alt="" style="height:37px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/sodimac.png" alt="" style="height:22px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/alsea.png" alt="" style="height:34px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/cerveceria-quilmes.png" alt="" style="height:32px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/telecom.png" alt="" style="height:23px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/banco-galicia.png" alt="" style="height:26px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/ternium.png" alt="" style="height:30px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/bairesdev.png" alt="" style="height:22px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/farmacity.png" alt="" style="height:25px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/dia.png" alt="" style="height:30px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/molinos.png" alt="" style="height:40px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/molinos-agro.png" alt="" style="height:33px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/perez-companc.png" alt="" style="height:40px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/pluspetrol.png" alt="" style="height:32px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/grupo-penaflor.png" alt="" style="height:22px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/msu-energy.png" alt="" style="height:30px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/metrogas.png" alt="" style="height:31px" loading="lazy" decoding="async"></li><li aria-hidden="true"><img src="img/logos/mega.png" alt="" style="height:25px" loading="lazy" decoding="async"></li></ul></div>
 </section>
 
 <section class="band" style="padding-top:clamp(8px,2vw,24px)">
   <div class="wrap">
-    <div class="test"><strong>3 seg.</strong><p>Es lo que tarda alguien en decidir si te sigue cuando entra a tu perfil. ¿Puede contar en una línea de qué sos referente? Si la respuesta es no, por ahí empezamos.</p></div>
+    <div class="test"><strong>3 seg.</strong><p>Es lo que tarda alguien en decidir si te sigue cuando entra a tu perfil. ¿Puede contar en una línea de qué sos referente? Si la respuesta es no, por ahí empezamos. <a class="tlink" href="#lista">Revisá el tuyo con el checklist de los 3 segundos, gratis →</a></p></div>
   </div>
 </section>
 
@@ -345,6 +365,7 @@ footer{font-size:14px}
     <div>
       <h2>Ocho clases, <em><span class="hl anno">un sistema tuyo.<svg class="draw" viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M4 16 C80 12 180 18 296 14"/></svg></span></em></h2>
       <p class="soft" style="margin-top:20px">Cada miércoles trabajamos una parte y te llevás un entregable. Al final no tenés apuntes: tenés un proyecto de Claude que conoce tu posicionamiento, tu audiencia y tu forma de escribir.</p>
+      <a class="cta ghost" href="#incluye">Ver todo lo que incluye</a>
     </div>
     <ol class="steps" id="steps"></ol>
   </div>
@@ -406,9 +427,10 @@ footer{font-size:14px}
     <h2>Fechas y precio</h2>
     <div class="dates" id="dates"></div>
     <div class="price">
-      <div class="on anno"><span>Si te inscribís en el live</span><strong><span class="circ">USD 990<svg class="draw" viewBox="0 0 200 100" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M104 8 C50 4 6 24 8 52 C10 82 70 96 120 92 C170 88 196 66 192 42 C188 18 150 6 92 12 C78 14 66 18 58 22"/></svg></span></strong><span>Solo para la lista de espera</span><p class="pnote hand"><svg class="draw" viewBox="0 0 120 80" aria-hidden="true"><path pathLength="1" d="M110 70 C80 74 40 60 22 14"/><path pathLength="1" d="M8 30 L22 11 L37 27"/></svg>ahorrás USD 210</p></div>
+      <div class="on anno"><span class="plabel">Si te inscribís en el live</span><strong><span class="circ">USD 990<svg class="draw" viewBox="0 0 200 100" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M104 8 C50 4 6 24 8 52 C10 82 70 96 120 92 C170 88 196 66 192 42 C188 18 150 6 92 12 C78 14 66 18 58 22"/></svg></span></strong><span>Solo para la lista de espera</span><p class="pnote hand"><svg class="draw" viewBox="0 0 120 80" aria-hidden="true"><path pathLength="1" d="M110 70 C80 74 40 60 22 14"/><path pathLength="1" d="M8 30 L22 11 L37 27"/></svg>ahorrás USD 210</p></div>
       <div><span class="soft">Precio de lista</span><strong>USD 1.200</strong><span class="soft">Desde el cierre del live</span></div>
     </div>
+    <div class="pcta"><a class="cta" href="#lista">Asegurar el precio de USD 990</a><span>Dejás tus datos hoy y pagás cuando abran las inscripciones, o reservás ahora.</span></div>
   </div>
 </section>
 
@@ -490,6 +512,17 @@ footer{font-size:14px}
     </form>
   </div>
 </dialog>
+
+<section class="band close" aria-labelledby="cierre">
+  <div class="wrap">
+    <p class="eyebrow">Cohorte 2 · desde el miércoles 17 de febrero de 2027</p>
+    <h2 id="cierre">Tu trayectoria ya existe. <em>Hagamos que se vea.</em></h2>
+    <a class="cta" href="#lista">Quiero mi lugar en la cohorte 2</a>
+    <p class="micro">Cupo limitado · 16 horas en vivo conmigo · USD 990 solo para la lista de espera</p>
+  </div>
+</section>
+
+<div class="sticky" id="sticky" hidden><span><b>Voz Ejecutiva</b> · cohorte 2 · USD 990 en la lista</span><a href="#lista">Quiero mi lugar</a></div>
 
 <footer class="band dark"><div class="wrap foot">
   <span>Vero Lombardo · Voz Ejecutiva</span>
@@ -587,6 +620,32 @@ footer{font-size:14px}
   };
   wirePay(document);
 
+  // Botón fijo: aparece después del hero y se esconde en el formulario y el cierre
+  (() => {
+    const st = document.getElementById("sticky"), hero = document.querySelector(".hero");
+    const hide = [document.getElementById("lista"), document.querySelector(".close")].filter(Boolean);
+    if (!st || !hero || !("IntersectionObserver" in window)) return;
+    const vis = new Map();
+    const upd = () => { st.hidden = vis.get(hero) !== false || hide.some(h => vis.get(h)); };
+    const io = new IntersectionObserver(es => { es.forEach(e => vis.set(e.target, e.isIntersecting)); upd(); });
+    [hero, ...hide].forEach(el => io.observe(el));
+  })();
+
+  // Descarga de regalos: dentro de Claude pasa por el permiso de descargas; fuera, el link normal
+  const dlP = (async () => { try { return await window.claude?.use?.("downloads"); } catch (e) { return null; } })();
+  document.addEventListener("click", async e => {
+    const a = e.target.closest && e.target.closest("a[download]");
+    if (!a || !window.claude) return;
+    e.preventDefault();
+    const name = a.getAttribute("href").split("/").pop();
+    try {
+      const dl = await dlP;
+      if (!dl) { window.open(a.href, "_blank", "noopener"); return; }
+      const blob = await (await fetch(a.href)).blob();
+      await dl.save({ filename: name, data: blob });
+    } catch (x) {}
+  });
+
   const ENDPOINT = ""; // URL del formulario de tu herramienta de email (ActiveCampaign, MailerLite, etc.)
 
   const steps = [
@@ -660,7 +719,8 @@ footer{font-size:14px}
         <div class="gift"><small>Voz Ejecutiva</small><strong>Checklist de perfil: los 3 segundos</strong></div>
       </div>
       <span class="free">LOS DOS, GRATIS</span>
-      <ul><li>✓ Revisá tu bandeja de entrada</li><li>✓ ¿No llegó en 5 minutos? Mirá en spam o promociones</li></ul>
+      <div class="dl"><a class="pay" href="regalos/guia-de-hooks.pdf" download>Descargar la guía de hooks</a><a class="pay" href="regalos/checklist-perfil.pdf" download>Descargar el checklist</a></div>
+      <ul><li>✓ También te los mandamos por mail</li><li>✓ ¿No llegó en 5 minutos? Mirá en spam o promociones</li></ul>
       <div class="up"><b>¿Ya sabés que querés entrar?</b><p>Reservá tu lugar en la cohorte 2 ahora y asegurate el precio de USD 990, en vez de USD 1.200.</p>
         <div class="btns"><a class="pay" href="#" data-pay>Pagar con tarjeta</a><a class="pay ghost" href="#" data-transfer>Pagar por transferencia</a></div></div>
       ${sent ? "" : '<p class="soft" style="font-size:13px">Vista previa: el formulario todavía no está conectado a la herramienta de email, así que tus datos no se guardaron.</p>'}
