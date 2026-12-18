@@ -53,7 +53,16 @@ a{color:inherit}
 .hwant li{border-left:3px solid #8FD47A;padding-left:14px;font-size:16px;color:var(--soft);line-height:1.4}
 .hwant b{display:block;color:var(--ink);font-weight:600;font-size:18px;margin-bottom:4px}
 .outs{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,72px);align-items:start;margin-top:clamp(24px,4vw,48px)}
-.when{margin-top:18px;font-weight:600;font-size:15px}
+
+.outs .hwant{counter-reset:o;gap:14px}
+.outs .hwant li{counter-increment:o;background:#fff;border:0;border-radius:10px;padding:22px 22px 24px;box-shadow:0 1px 0 rgba(0,0,0,.04),0 10px 30px rgba(0,0,0,.05)}
+.outs .hwant li::before{content:"0" counter(o);display:block;font-family:"Playfair Display",Georgia,serif;font-size:15px;color:#5E9E4C;margin-bottom:14px;letter-spacing:.04em}
+.outs .hwant b{font-family:"Playfair Display",Georgia,serif;font-weight:500;font-size:clamp(22px,1.9vw,26px);line-height:1.15;margin-bottom:8px}
+.outs .cta{margin-top:26px}
+ul.when{list-style:none;padding:0;margin:22px 0 0;display:flex;flex-wrap:wrap;gap:8px 18px;font-weight:600;font-size:15px}
+ul.when li{display:flex;align-items:center;gap:8px}
+ul.when li::before{content:"";width:8px;height:8px;border-radius:50%;background:#8FD47A}
+
 .tbtn{font-size:15px;font-weight:600;color:#fff;text-decoration:none;border:1.5px solid rgba(255,255,255,.7);border-radius:999px;padding:10px 18px;min-height:44px;display:inline-flex;align-items:center}
 .tbtn:hover{background:#fff;color:var(--dark)}
 .proof{list-style:none;padding:0;margin:clamp(28px,3.5vw,44px) 0 0;display:flex;flex-wrap:wrap;gap:12px 0;border-top:1px solid rgba(255,255,255,.25);padding-top:20px;max-width:36em}
@@ -80,7 +89,7 @@ dialog.nl::backdrop{background:rgba(20,20,20,.62)}
 .badge small{display:block;font-size:14px;color:#ECECEC}
 .eyebrow{font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--soft);margin-bottom:20px}
 .dark .eyebrow{color:#BDBDBD}
-.logos{padding-bottom:clamp(40px,5vw,72px)}
+.logos{padding-bottom:clamp(24px,3vw,40px)}
 .marquee{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
 .track{list-style:none;margin:0;padding:0;display:flex;align-items:center;width:max-content;animation:roll 90s linear infinite}
 .marquee:hover .track{animation-play-state:paused}
@@ -319,7 +328,8 @@ footer{font-size:14px}
       <div>
         <h2 id="out">Lo que cambia <em>cuando tu voz se ve.</em></h2>
         <p class="soft" style="margin-top:18px">Voz Ejecutiva es el programa para founders, CEOs y directores: en 8 encuentros en vivo armás tu posicionamiento, tu perfil y un sistema de contenido con IA para lograrlo.</p>
-        <p class="when">Arranca el miércoles 17 de febrero de 2027 · 8 clases en vivo · cupo limitado</p>
+        <ul class="when" aria-label="Datos de la cohorte"><li>Desde el 17 de febrero</li><li>8 clases en vivo</li><li>Cupo limitado</li></ul>
+        <a class="cta" href="#lista">Quiero mi lugar en la cohorte 2</a>
       </div>
       <ul class="hwant">
         <li><b>Que te busquen a vos</b>clientes, socios y talento que llegan solos</li>
@@ -328,7 +338,6 @@ footer{font-size:14px}
         <li><b>Ser la única opción</b>una categoría propia, fuera del mar de perfiles iguales</li>
       </ul>
     </div>
-    <div class="test"><strong>3 seg.</strong><p>Es lo que tarda alguien en decidir si te sigue cuando entra a tu perfil. ¿Puede contar en una línea de qué sos referente? Si la respuesta es no, por ahí empezamos. <a class="tlink" href="#lista">Revisá el tuyo con el checklist de los 3 segundos, gratis →</a></p></div>
   </div>
 </section>
 
@@ -438,6 +447,12 @@ footer{font-size:14px}
       <div><h3>Es para vos si</h3><ul id="yes"></ul></div>
       <div><h3>No es para vos si</h3><ul id="no"></ul></div>
     </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <div class="test" style="margin-top:0"><strong>3 seg.</strong><p>Es lo que tarda alguien en decidir si te sigue cuando entra a tu perfil. ¿Puede contar en una línea de qué sos referente? Si la respuesta es no, por ahí empezamos. <a class="tlink" href="#lista">Revisá el tuyo con el checklist de los 3 segundos, gratis →</a></p></div>
   </div>
 </section>
 
