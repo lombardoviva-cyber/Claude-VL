@@ -158,6 +158,7 @@ a{color:inherit}
 .nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:36px}
 .nums div{border-top:1px solid #6E6E6E;padding-top:16px}
 .nums [data-n]{font-variant-numeric:tabular-nums}
+.nfecha{margin-top:14px;font-size:14px}
 .nums strong{display:block;font-family:"Playfair Display",Georgia,serif;font-weight:500;font-size:clamp(32px,4.6vw,64px);line-height:1;color:var(--lime);margin-bottom:8px}
 .ladder{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;align-items:end}
 .ladder li{border-radius:4px 4px 0 0;padding:18px;display:flex;flex-direction:column;justify-content:flex-end;color:var(--ink)}
@@ -279,11 +280,12 @@ footer{font-size:14px}
     <p class="eyebrow">Mi 2026 en LinkedIn</p>
     <h2>Empecé en enero. <em>En septiembre era #1 del mundo.</em></h2>
     <div class="nums">
-      <div><strong data-n="560" data-pre="+" data-suf=" mil">+560 mil</strong><span class="soft">impresiones en el último año</span></div>
-      <div><strong data-n="10000" data-pre="+">+10.000</strong><span class="soft">interacciones en mis posts</span></div>
-      <div><strong data-n="73" data-pre="+" data-suf="%">+73%</strong><span class="soft">seguidores: hoy somos <span data-n="19400">19.400</span></span></div>
+      <div><strong id="n-imp" data-n="560" data-pre="+" data-suf=" mil">+560 mil</strong><span class="soft">impresiones en el último año</span></div>
+      <div><strong id="n-int" data-n="10000" data-pre="+">+10.000</strong><span class="soft">interacciones en mis posts</span></div>
+      <div><strong id="n-pct" data-n="73" data-pre="+" data-suf="%">+73%</strong><span class="soft">seguidores: hoy somos <span id="n-seg" data-n="19400">19.400</span></span></div>
       <div><strong data-n="165">165</strong><span class="soft">posts publicados de enero a diciembre</span></div>
     </div>
+    <p class="soft nfecha" id="nfecha" hidden>Datos de LinkedIn Analytics, actualizados el <span id="nfecha-d"></span>.</p>
     <ol class="ladder" aria-label="Mi recorrido en el ranking de Favikon durante 2026">
       <li><small>Marzo · a los 80 días</small><strong>#1 Argentina</strong><span>en Recursos Humanos</span></li>
       <li><small>Después</small><strong>#1 mujeres</strong><span>de Iberoamérica</span></li>
@@ -433,21 +435,49 @@ footer{font-size:14px}
   const io = "IntersectionObserver" in window ? new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), {threshold: .4}) : null;
   document.querySelectorAll(".anno").forEach(el => io ? io.observe(el) : el.classList.add("in"));
 
-  // Contadores: suben desde 0 cuando la sección entra en pantalla
+  // Contadores: suben desde 0 cuando la sección entra en pantalla.
+  // Los valores vienen de la base del artifact (stats/linkedin), que el agente diario actualiza.
   const fmt = n => n.toLocaleString("es-AR");
   const counters = [...document.querySelectorAll("[data-n]")];
   const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const paint = (el, v) => el.textContent = (el.dataset.pre || "") + fmt(v) + (el.dataset.suf || "");
+  const run = el => {
+    const from = +(el.dataset.now || 0), to = +el.dataset.n;
+    if (still) { paint(el, to); el.dataset.now = to; return; }
+    const t0 = performance.now(), dur = 1800;
+    const step = t => { const k = Math.min(1, (t - t0) / dur); const v = Math.round(from + (to - from) * (1 - Math.pow(1 - k, 3))); paint(el, v); el.dataset.now = v; if (k < 1) requestAnimationFrame(step); };
+    requestAnimationFrame(step);
+  };
   if (!still && "IntersectionObserver" in window && counters.length) {
-    const paint = (el, v) => el.textContent = (el.dataset.pre || "") + fmt(v) + (el.dataset.suf || "");
     counters.forEach(el => paint(el, 0));
-    const run = el => {
-      const to = +el.dataset.n, t0 = performance.now(), dur = 1800;
-      const step = t => { const k = Math.min(1, (t - t0) / dur); paint(el, Math.round(to * (1 - Math.pow(1 - k, 3)))); if (k < 1) requestAnimationFrame(step); };
-      requestAnimationFrame(step);
-    };
-    const co = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { run(e.target); co.unobserve(e.target); } }), { threshold: .6 });
+    const co = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.dataset.seen = "1"; run(e.target); co.unobserve(e.target); } }), { threshold: .6 });
     counters.forEach(el => co.observe(el));
-  }
+  } else counters.forEach(el => { el.dataset.seen = "1"; el.dataset.now = el.dataset.n; });
+  const setNum = (id, v) => {
+    const el = document.getElementById(id);
+    if (!el || !Number.isFinite(v) || v <= 0 || +el.dataset.n === v) return;
+    el.dataset.n = v;
+    if (el.dataset.seen) run(el);
+  };
+  (async () => {
+    try {
+      const db = await window.claude?.use?.("db");
+      if (!db) return;
+      db.doc("stats/linkedin").onSnapshot(snap => {
+        if (!snap.exists) return;
+        const d = snap.data() || {};
+        setNum("n-imp", Math.round(Number(d.impresiones) / 1000));
+        setNum("n-int", Number(d.interacciones));
+        setNum("n-pct", Number(d.crecimiento_seguidores_pct));
+        setNum("n-seg", Number(d.seguidores));
+        if (typeof d.actualizado === "string" && /^\d{4}-\d{2}-\d{2}$/.test(d.actualizado)) {
+          const [y, m, dd] = d.actualizado.split("-");
+          document.getElementById("nfecha-d").textContent = `${dd}/${m}/${y}`;
+          document.getElementById("nfecha").hidden = false;
+        }
+      }, () => {});
+    } catch (e) {}
+  })();
 
   const ENDPOINT = ""; // URL del formulario de tu herramienta de email (ActiveCampaign, MailerLite, etc.)
 
