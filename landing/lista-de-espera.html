@@ -22,11 +22,11 @@ a{color:inherit}
 .hero{margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + clamp(28px,4vw,56px))}
 .top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:clamp(32px,5vw,64px);font-size:15px}
 .top b{font-family:"Playfair Display",Georgia,serif;font-size:22px;font-weight:600}
-.hero{position:relative;overflow:hidden;background:#5A5B5B;color:#F2F2F2;min-height:clamp(640px,56vw,860px)}
+.hero{position:relative;overflow:hidden;background:linear-gradient(180deg,#575A5C,#626364 45%,#5F6060 80%,#5A5B5B);color:#F2F2F2;min-height:clamp(640px,56vw,860px)}
 .hero .soft{color:#ECECEC}
-.stage{position:absolute;right:0;top:0;height:100%;aspect-ratio:12/7;background:url(img/hero-banner.jpg) center/cover no-repeat;pointer-events:none}
+.stage{position:absolute;right:0;top:0;bottom:0;left:calc(max(5vw,16px) + min(600px,45vw) - 220px);background:url(img/hero-banner.jpg) 74% top/cover no-repeat;pointer-events:none;-webkit-mask-image:linear-gradient(90deg,transparent,#000 32%);mask-image:linear-gradient(90deg,transparent,#000 32%)}
 .hero .wrap{position:relative}
-.hcopy{max-width:min(600px,50%)}
+.hcopy{max-width:min(600px,45vw)}
 .chip{background:rgba(30,30,30,.28)}
 .hand{font-family:Caveat,"Segoe Print",cursive;font-weight:600;line-height:1.05}
 .draw{fill:none;stroke:currentColor;stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round;overflow:visible}
@@ -44,7 +44,30 @@ a{color:inherit}
 .badge svg{width:52px;height:52px;flex:none;color:#fff}
 .litag{display:flex;align-items:center;gap:14px;margin-bottom:22px;font-size:14px;letter-spacing:.1em;text-transform:uppercase;font-weight:600}
 .litag svg{width:clamp(48px,4.4vw,60px);height:auto;flex:none;color:#fff}
-.lead2{font-size:17px;max-width:36em;margin-top:14px}
+.lead2{font-size:17px;max-width:36em;margin-top:18px}
+.hero h1{font-size:clamp(40px,4.4vw,64px)}
+.hero .lead{margin-top:18px}
+.hero .cta{margin-top:24px}
+.hero .meta{margin-top:20px}
+.hwant{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 22px;max-width:36em}
+.hwant li{border-left:3px solid var(--lime);padding-left:12px;font-size:15px;color:#E4E4E4;line-height:1.35}
+.hwant b{display:block;color:#fff;font-weight:600;font-size:17px;margin-bottom:2px}
+.tc{position:absolute;right:max(5vw,16px);bottom:clamp(32px,4vw,64px);width:min(300px,26vw);text-align:right;background:rgba(24,24,24,.55);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);padding:14px 16px;border-radius:6px;color:#fff;text-decoration:none;text-shadow:0 1px 12px rgba(0,0,0,.35)}
+.tc svg{display:block;width:70px;height:36px;color:var(--lime);margin:0 0 6px auto;transform:scaleX(-1)}
+.tc b{display:block;font-family:Caveat,"Segoe Print",cursive;font-size:clamp(26px,2.3vw,34px);line-height:1;color:var(--lime)}
+.tc small{display:block;font-size:14px;margin-top:6px;color:#F2F2F2}
+dialog.nl{border:0;padding:0;border-radius:6px;max-width:min(520px,calc(100vw - 32px));width:100%;background:var(--paper);color:var(--ink);box-shadow:0 30px 80px rgba(0,0,0,.4)}
+dialog.nl::backdrop{background:rgba(20,20,20,.62)}
+.nlh{background:var(--lime);padding:28px 28px 22px;position:relative}
+.nlh p{font-size:13px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;margin:0 0 10px}
+.nlh h2{font-size:clamp(28px,4vw,36px)}
+.nlx{position:absolute;top:8px;right:8px;width:44px;height:44px;min-height:44px;padding:0;border-radius:50%;background:transparent;color:var(--ink);font-size:26px;line-height:1}
+.nlb{padding:22px 28px 28px;display:grid;gap:14px}
+.nlb ul{margin:0;padding-left:1.1em;color:var(--soft)}
+.nlb li{margin:4px 0}
+.nlb form{padding:0;gap:12px;background:none}
+.nlb small{color:var(--soft);font-size:13px}
+.linkbtn{font:inherit;font-weight:500;background:none;border:0;padding:0;color:inherit;cursor:pointer;display:inline-flex;align-items:center;gap:8px;min-height:44px;text-decoration:underline;text-underline-offset:3px}
 .badge b{display:block;font-weight:600;font-size:17px}
 .badge small{display:block;font-size:14px;color:#ECECEC}
 .eyebrow{font-size:14px;letter-spacing:.08em;text-transform:uppercase;color:var(--soft);margin-bottom:20px}
@@ -203,9 +226,9 @@ summary{cursor:pointer;font-family:"Playfair Display",serif;font-size:22px;list-
 summary::-webkit-details-marker{display:none}
 details p{margin-top:8px;color:var(--soft);max-width:44em}
 footer{font-size:14px}
-@media(max-width:860px){.hero{min-height:0;padding-bottom:0;background:#5E6062}.stage{display:none}.hcopy{max-width:none}
+@media(max-width:860px){.tc{position:static;width:auto;display:block;padding:22px 0 30px;text-align:left;background:none;backdrop-filter:none;-webkit-backdrop-filter:none;border-radius:0}.tc svg{display:none}.hwant{grid-template-columns:minmax(0,1fr)}.hero{min-height:0;padding-bottom:0;background:#5E6062}.stage{display:none}.hcopy{max-width:none}
 .hero-m{display:block;position:relative;margin:24px calc(-1*max(5vw,16px)) 0}
-.hero-m img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 15%;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 18%);mask-image:linear-gradient(180deg,transparent 0,#000 18%)}
+.hero-m img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;object-position:center 6%;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 18%);mask-image:linear-gradient(180deg,transparent 0,#000 18%)}
 .fnote svg{transform:rotate(70deg);width:80px}
 .two,.fit,.price{grid-template-columns:minmax(0,1fr)}.side{max-width:none}.dates{grid-template-columns:repeat(2,minmax(0,1fr))}.want,.facts,.nums,.ladder{grid-template-columns:repeat(2,minmax(0,1fr))}.ladder li{min-height:0!important;border-radius:4px}.kit{grid-template-columns:minmax(0,1fr)}.mock{max-width:640px;margin-inline:auto;width:100%;top:0;padding-bottom:12%}}
 @media(max-width:560px){.want,.facts,.test,.ladder{grid-template-columns:minmax(0,1fr)}.wins li{grid-template-columns:minmax(0,1fr);gap:2px}.row{grid-template-columns:minmax(0,1fr)}}
@@ -217,16 +240,22 @@ footer{font-size:14px}
     <div class="top"><b>Vero Lombardo</b><span>Voz Ejecutiva · cohorte 2</span></div>
     <div class="hcopy">
       <p class="litag"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg><span>Programa en vivo<br>de LinkedIn</span></p>
-      <h1>De ejecutiva <em>a <span class="ul anno">referente.<svg class="draw" viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M5 18 C70 9 150 6 295 12"/><path pathLength="1" d="M40 26 C120 19 200 18 262 22"/></svg></span></em></h1>
+      <h1>No necesitás ser influencer. <em>Necesitás <span class="ul anno">influencia.<svg class="draw" viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M5 18 C70 9 150 6 295 12"/><path pathLength="1" d="M40 26 C120 19 200 18 262 22"/></svg></span></em></h1>
       <p class="lead">Ves a gente con menos experiencia que vos ocupando el lugar de referente en tu industria. Sabés de lo tuyo. Es hora de que se vea.</p>
-      <p class="lead2 soft">Voz Ejecutiva es el programa para founders, CEOs y directores: en 8 encuentros en vivo armás tu posicionamiento, tu perfil y un sistema de contenido con IA para que en LinkedIn te busquen a vos.</p>
+      <ul class="hwant">
+        <li><b>Que te busquen a vos</b>clientes, socios y talento que llegan solos</li>
+        <li><b>Que te inviten a hablar</b>escenarios, paneles y podcasts de tu industria</li>
+        <li><b>Que te citen</b>medios, colegas y LinkedIn News</li>
+        <li><b>Ser la única opción</b>una categoría propia, fuera del mar de perfiles iguales</li>
+      </ul>
+      <p class="lead2 soft">Voz Ejecutiva es el programa para founders, CEOs y directores: en 8 encuentros en vivo armás tu posicionamiento, tu perfil y un sistema de contenido con IA para lograrlo.</p>
       <div class="meta"><span class="chip">Arranca el miércoles 17 de febrero de 2027</span><span class="chip">8 clases en vivo</span><span class="chip">Cupo limitado</span></div>
       <a class="cta" href="#lista">Quiero entrar a la lista de espera</a>
-      <a class="badge" href="https://www.linkedin.com/in/vero-lombardo/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg><span><b>Top Creator #1 en LinkedIn</b><small>Communication Skills y Employer Branding · Favikon 2026</small></span></a>
     </div>
     <div class="hero-m anno">
       <img src="img/vero-hero.jpg" alt="Vero Lombardo de pie, con traje negro, en un estudio de fondo gris">
     </div>
+    <a class="tc anno" href="https://www.linkedin.com/in/vero-lombardo/" target="_blank" rel="noopener"><svg class="draw" viewBox="0 0 120 60" aria-hidden="true"><path pathLength="1" d="M112 52 C80 56 30 44 10 12"/><path pathLength="1" d="M4 30 L9 9 L29 18"/></svg><b>Top Creator #1 en LinkedIn</b><small>Communication Skills<br>y Employer Branding · Favikon 2026</small></a>
   </div>
 </section>
 
@@ -237,14 +266,6 @@ footer{font-size:14px}
 
 <section class="band" style="padding-top:clamp(8px,2vw,24px)">
   <div class="wrap">
-    <p class="eyebrow">Lo que buscás</p>
-    <h2>No necesitás ser influencer. <em>Necesitás <span class="hl anno">influencia.<svg class="draw" viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M4 16 C80 12 180 18 296 14"/></svg></span></em></h2>
-    <div class="want">
-      <div><h3>Que te busquen a vos</h3><p class="soft">Clientes, socios y talento que llegan solos, en vez de salir a perseguirlos.</p></div>
-      <div><h3>Que te inviten a hablar</h3><p class="soft">Escenarios, paneles y podcasts de tu industria.</p></div>
-      <div><h3>Que te citen</h3><p class="soft">Medios, colegas y LinkedIn News, cuando necesitan a alguien que sepa de tu tema.</p></div>
-      <div><h3>Ser la única opción</h3><p class="soft">Una categoría propia, fuera del mar de perfiles que dicen lo mismo.</p></div>
-    </div>
     <div class="test"><strong>3 seg.</strong><p>Es lo que tarda alguien en decidir si te sigue cuando entra a tu perfil. ¿Puede contar en una línea de qué sos referente? Si la respuesta es no, por ahí empezamos.</p></div>
   </div>
 </section>
@@ -257,7 +278,7 @@ footer{font-size:14px}
       <p class="soft" style="margin-top:14px">Desde enero de 2026 las publico en LinkedIn. Lo que enseño en Voz Ejecutiva es el sistema que usé este año.</p>
       <div class="social">
         <a href="https://www.linkedin.com/in/vero-lombardo/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>LinkedIn</a>
-        <a href="https://puntobridge.substack.com/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22.539 8.242H1.46V5.406h21.08v2.836zM1.46 10.812V24L12 18.11 22.54 24V10.812H1.46zM22.54 0H1.46v2.836h21.08V0z"/></svg>Newsletter Punto BRIDGE</a>
+        <button type="button" class="linkbtn" data-nl><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3z M3 6l9 7 9-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Newsletter Voz Ejecutiva</button>
         <span class="soon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.6" cy="6.4" r="1.3" fill="currentColor"/></svg>Instagram · muy pronto</span>
       </div>
     </div>
@@ -268,7 +289,7 @@ footer{font-size:14px}
         <li><strong>LinkedIn News</strong><span>destacada en la edición de América Latina</span></li>
         <li><strong>Keynote Speaker Internacional</strong><span>en CONCIN 2026, Santo Domingo, República Dominicana</span></li>
         <li><strong>Speaker</strong><span>en el CI Summit de Lima, Perú; masterclass “Tu voz ejecutiva en LinkedIn” en Speakhers y clase de marca personal en Startup at School</span></li>
-        <li><strong>Punto BRIDGE</strong><span>mi newsletter, y el reporte “Latinoamérica en el Future of Jobs 2027”</span></li>
+        <li><strong>Reporte</strong><span>“Latinoamérica en el Future of Jobs 2027”</span></li>
         <li><strong>11 ejecutivos</strong><span>de 4 países en la cohorte 1 de este programa</span></li>
       </ul>
     </div>
@@ -420,11 +441,34 @@ footer{font-size:14px}
   </div>
 </section>
 
+<dialog class="nl" id="nl" aria-labelledby="nlt">
+  <div class="nlh">
+    <p>Newsletter gratuito</p>
+    <h2 id="nlt">Voz Ejecutiva, <em>el newsletter.</em></h2>
+    <button type="button" class="nlx" id="nlx" aria-label="Cerrar">×</button>
+  </div>
+  <div class="nlb" id="nlb">
+    <p>Lo que cambia en LinkedIn y cómo usarlo para posicionarte como referente. Para founders, CEOs y directores.</p>
+    <ul>
+      <li>Novedades y cambios de LinkedIn, explicados en criollo</li>
+      <li>Qué está funcionando en perfiles y posts de ejecutivos</li>
+      <li>Una idea o un hook listo para usar esa semana</li>
+    </ul>
+    <form id="nlf" novalidate>
+      <label>Nombre<input id="nln" name="nombre" autocomplete="given-name" required></label>
+      <label>Email<input id="nle" name="email" type="email" autocomplete="email" required></label>
+      <p class="err" id="nlerr" role="alert" hidden></p>
+      <button type="submit">Quiero recibirlo</button>
+      <small>Una vez por semana, cinco minutos de lectura. Te das de baja con un clic.</small>
+    </form>
+  </div>
+</dialog>
+
 <footer class="band dark"><div class="wrap foot">
   <span>Vero Lombardo · Voz Ejecutiva</span>
   <nav class="social" aria-label="Redes">
     <a href="https://www.linkedin.com/in/vero-lombardo/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>LinkedIn</a>
-    <a href="https://puntobridge.substack.com/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22.539 8.242H1.46V5.406h21.08v2.836zM1.46 10.812V24L12 18.11 22.54 24V10.812H1.46zM22.54 0H1.46v2.836h21.08V0z"/></svg>Punto BRIDGE</a>
+    <button type="button" class="linkbtn" data-nl><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3z M3 6l9 7 9-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Newsletter</button>
     <span class="soon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.6" cy="6.4" r="1.3" fill="currentColor"/></svg>Instagram · muy pronto</span>
   </nav>
 </div></footer>
@@ -478,6 +522,33 @@ footer{font-size:14px}
       }, () => {});
     } catch (e) {}
   })();
+
+  // Pop-up del newsletter: aparece al entrar, una sola vez por visitante
+  const NL_ENDPOINT = ""; // URL del formulario del newsletter (herramienta de email a definir)
+  const nl = document.getElementById("nl");
+  const nlSeen = () => { try { return localStorage.getItem("ve-nl") } catch (e) { return null } };
+  const nlMark = v => { try { localStorage.setItem("ve-nl", v) } catch (e) {} };
+  const nlOpen = () => { if (nl && !nl.open && nl.showModal) nl.showModal(); };
+  document.getElementById("nlx").addEventListener("click", () => nl.close());
+  nl.addEventListener("click", e => { if (e.target === nl) nl.close(); });
+  nl.addEventListener("close", () => { if (!nlSeen()) nlMark("cerrado"); });
+  document.querySelectorAll("[data-nl]").forEach(b => b.addEventListener("click", nlOpen));
+  if (!nlSeen()) setTimeout(nlOpen, 1500);
+  document.getElementById("nlf").addEventListener("submit", async e => {
+    e.preventDefault();
+    const n = document.getElementById("nln").value.trim(), m = document.getElementById("nle").value.trim();
+    const er = document.getElementById("nlerr");
+    if (!n || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m)) { er.textContent = "Completá tu nombre y un email válido."; er.hidden = false; return; }
+    er.hidden = true;
+    if (NL_ENDPOINT) { try { await fetch(NL_ENDPOINT, { method: "POST", body: new FormData(e.target), mode: "no-cors" }); } catch (x) {} }
+    nlMark("suscripto");
+    const box = document.getElementById("nlb");
+    box.replaceChildren();
+    const h = document.createElement("h3"); h.textContent = "¡Listo, " + n + "!";
+    const p = document.createElement("p"); p.textContent = "El próximo número de Voz Ejecutiva te llega a " + m + ".";
+    const c = document.createElement("button"); c.type = "button"; c.textContent = "Seguir viendo la página"; c.addEventListener("click", () => nl.close());
+    box.append(h, p, c); c.focus();
+  });
 
   const ENDPOINT = ""; // URL del formulario de tu herramienta de email (ActiveCampaign, MailerLite, etc.)
 
