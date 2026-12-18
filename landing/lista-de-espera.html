@@ -66,9 +66,15 @@ a{color:inherit}
 .social svg{width:20px;height:20px;flex:none}
 .social .soon{color:var(--soft)}
 .dark .social .soon{color:#BDBDBD}
-.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px;margin:32px 0 8px}
-.svc div{border:1px solid #6E6E6E;border-radius:4px;padding:22px}
-.svc h3{margin-bottom:8px;font-size:22px}
+.tiers{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:16px}
+.tiers li{border:1px solid #6E6E6E;border-radius:4px;padding:22px;display:flex;flex-direction:column}
+.tiers .eyebrow{margin-bottom:10px;font-size:13px}
+.tiers h3{font-size:22px;margin-bottom:8px}
+.tiers strong{font-family:"Playfair Display",Georgia,serif;font-weight:500;font-size:34px;line-height:1;margin-top:auto;padding-top:20px}
+.tiers small{color:#BDBDBD;font-size:14px;margin-top:6px}
+.tiers a{margin-top:18px;min-height:44px;display:inline-flex;align-items:center;font-weight:600}
+.tiers .hot{background:var(--lime);border-color:var(--lime);color:var(--ink)}
+.tiers .hot .eyebrow,.tiers .hot .soft,.tiers .hot small{color:var(--soft)}
 .foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 24px}
 .foot .social{margin-top:0}
 .circ{position:relative;display:inline-block}
@@ -209,8 +215,8 @@ footer{font-size:14px}
     <h2>Fechas y precio</h2>
     <div class="dates" id="dates"></div>
     <div class="price">
-      <div class="on anno"><span>Si te inscribís en el live</span><strong><span class="circ">USD 990<svg class="draw" viewBox="0 0 200 100" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M104 8 C50 4 6 24 8 52 C10 82 70 96 120 92 C170 88 196 66 192 42 C188 18 150 6 92 12 C78 14 66 18 58 22"/></svg></span></strong><span>Solo para la lista de espera</span><p class="pnote hand"><svg class="draw" viewBox="0 0 120 80" aria-hidden="true"><path pathLength="1" d="M110 70 C80 74 40 60 22 14"/><path pathLength="1" d="M8 30 L22 11 L37 27"/></svg>ahorrás USD 200</p></div>
-      <div><span class="soft">Precio de lista</span><strong>USD 1.190</strong><span class="soft">Desde el cierre del live</span></div>
+      <div class="on anno"><span>Si te inscribís en el live</span><strong><span class="circ">USD 990<svg class="draw" viewBox="0 0 200 100" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M104 8 C50 4 6 24 8 52 C10 82 70 96 120 92 C170 88 196 66 192 42 C188 18 150 6 92 12 C78 14 66 18 58 22"/></svg></span></strong><span>Solo para la lista de espera</span><p class="pnote hand"><svg class="draw" viewBox="0 0 120 80" aria-hidden="true"><path pathLength="1" d="M110 70 C80 74 40 60 22 14"/><path pathLength="1" d="M8 30 L22 11 L37 27"/></svg>ahorrás USD 210</p></div>
+      <div><span class="soft">Precio de lista</span><strong>USD 1.200</strong><span class="soft">Desde el cierre del live</span></div>
     </div>
   </div>
 </section>
@@ -251,12 +257,12 @@ footer{font-size:14px}
   </div>
 </section>
 
-<section class="band dark" id="empresas">
+<section class="band dark" id="servicios">
   <div class="wrap">
-    <p class="eyebrow">Además, para empresas</p>
-    <h2>Llevo esto a <em>tu equipo.</em></h2>
-    <div class="svc"><div><h3>Employee advocacy</h3><p class="soft">Que tus colaboradores cuenten la empresa en LinkedIn, con guía, contenido y medición.</p></div><div><h3>Posicionamiento ejecutivo</h3><p class="soft">Para el CEO y el equipo directivo: tema, perfil y agenda de contenido de cada líder.</p></div><div><h3>Capacitación en LinkedIn corporativo</h3><p class="soft">Talleres para equipos que necesitan usar LinkedIn con criterio y en nombre de la marca.</p></div><div><h3>Comunicación interna y marca empleadora</h3><p class="soft">Con el Método BRIDGE: que la empresa sea elegida por lo que es, no solo por lo que paga.</p></div><div><h3>Keynotes y talleres</h3><p class="soft">Charlas para eventos y equipos sobre voz ejecutiva, marca empleadora e IA.</p></div></div>
-    <a class="cta" href="mailto:hola@veronicalombardo.com?subject=Programas%20para%20empresas">Escribime para tu empresa</a>
+    <p class="eyebrow">Formas de trabajar conmigo</p>
+    <h2>De la cohorte <em>a todo el directorio.</em></h2>
+    <ol class="tiers"><li class="hot"><p class="eyebrow">Para vos</p><h3>Voz Ejecutiva · cohorte</h3><p class="soft">8 clases en vivo, el grupo de la cohorte y tu proyecto de Claude.</p><strong>USD 1.200</strong><small>USD 990 si te inscribís en el live</small><a href="#lista">Lista de espera</a></li><li class=""><p class="eyebrow">Para founders</p><h3>Founders</h3><p class="soft">La cohorte más tres sesiones 1:1 conmigo.</p><strong>USD 1.900</strong><a href="#lista">Lista de espera</a></li><li class=""><p class="eyebrow">Para el CEO</p><h3>BRI CEO</h3><p class="soft">90 días de trabajo 1:1.</p><strong>USD 6.000</strong><a href="mailto:hola@veronicalombardo.com?subject=BRI%20CEO">Escribime</a></li><li class=""><p class="eyebrow">Para la empresa</p><h3>BRI Empresa</h3><p class="soft">Para el equipo directivo.</p><strong>A cotizar</strong><a href="mailto:hola@veronicalombardo.com?subject=BRI%20Empresa">Pedí una propuesta</a></li><li class=""><p class="eyebrow">Para equipos</p><h3>Workshop LinkedIn</h3><p class="soft">Un taller de LinkedIn para tu equipo.</p><strong>USD 900</strong><a href="mailto:hola@veronicalombardo.com?subject=Workshop%20LinkedIn">Escribime</a></li></ol>
+    <p class="soft" style="margin-top:24px;max-width:46em">También trabajo con empresas en employee advocacy, comunicación interna y marca empleadora con el Método BRIDGE, y doy keynotes. <a href="mailto:hola@veronicalombardo.com?subject=Programas%20para%20empresas">Escribime a hola@veronicalombardo.com</a>.</p>
   </div>
 </section>
 
