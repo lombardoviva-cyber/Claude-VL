@@ -313,13 +313,23 @@ footer{font-size:14px}
 .fnote svg{transform:rotate(70deg);width:80px}
 .two,.fit,.price{grid-template-columns:minmax(0,1fr)}.side{max-width:none}.dates{grid-template-columns:repeat(2,minmax(0,1fr))}.want,.facts,.nums,.ladder{grid-template-columns:repeat(2,minmax(0,1fr))}.ladder li{min-height:0!important;border-radius:4px}.kit{grid-template-columns:minmax(0,1fr)}.mock{max-width:640px;margin-inline:auto;width:100%;top:0;padding-bottom:12%}}
 @media(max-width:560px){.hwant{grid-template-columns:minmax(0,1fr)}.proof{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.proof li{padding-right:8px;font-size:13px}.proof li+li{padding-left:10px}.proof b{font-size:20px}.tbtn{padding:8px 14px;font-size:14px}.paths{grid-template-columns:minmax(0,1fr)}.want,.facts,.test,.ladder{grid-template-columns:minmax(0,1fr)}.wins li{grid-template-columns:minmax(0,1fr);gap:2px}.row{grid-template-columns:minmax(0,1fr)}}
+.take>li{padding:18px 0}.take ul{list-style:none;margin:6px 0 0;padding:0}.take ul li{display:block;border:0;padding:3px 0;font-size:16px;line-height:1.45;color:#34452F}
+.test{margin-top:clamp(28px,4vw,48px)}
+.gris .eyebrow{color:#E4E4E4}.lcl{font-family:"Playfair Display",Georgia,serif;font-size:22px;line-height:1.3;margin:12px 0 0}
+.gets{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:8px;font-size:16px;line-height:1.45}.gets b{color:var(--lime);font-weight:600}
+.fsm{text-align:center;font-size:14px;color:var(--soft)}.ya{margin:16px 0 0;font-size:16px;background:var(--dark);color:#F2F2F2;border-radius:4px;padding:14px 18px;text-align:center}
+#paraquien{padding-top:0}
+.ladder .circ svg{left:-7%;right:auto;width:118%}.ya a{color:var(--lime);font-weight:600}
+.mas{list-style:none;margin:28px 0 0;padding:0}.mas li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr) minmax(0,.9fr) auto;gap:6px 24px;align-items:center;padding:18px 0;border-top:1px solid #555}
+.mas b{font-weight:600;font-size:18px}.mas span{color:#BDBDBD;font-size:16px}.mas strong{font-family:"Playfair Display",Georgia,serif;font-weight:500;font-size:24px}.mas a{min-height:44px;display:inline-flex;align-items:center;color:var(--lime);font-weight:600;min-width:9.5em}
+@media(max-width:760px){.mas li{grid-template-columns:minmax(0,1fr) auto}.mas span{grid-column:1/-1;grid-row:2}.mas a{grid-column:1/-1}}
 </style>
 
 <header class="site">
   <div class="wrap">
     <a class="brand" href="#top">Vero Lombardo</a>
     <nav aria-label="Secciones"><a href="#programa">Programa</a><a href="#incluye">Qué incluye</a><a href="#precio">Precio</a><a href="#faq">Preguntas</a></nav>
-    <a class="tbtn" href="#lista">Reservar mi lugar</a>
+    <a class="tbtn" href="#lista">Lista de espera</a>
   </div>
 </header>
 
@@ -331,7 +341,7 @@ footer{font-size:14px}
       <h1><span class="l1">No necesitás ser influencer.</span> <em class="l2">Necesitás <span class="ul anno">influencia.<svg class="draw" viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M5 18 C70 9 150 6 295 12"/><path pathLength="1" d="M40 26 C120 19 200 18 262 22"/></svg></span></em></h1>
       <p class="lead">Ves a gente con menos experiencia que vos ocupando el lugar de referente en tu industria. Sabés de lo tuyo. Es hora de que se vea.</p>
       <a class="cta" href="#lista">Quiero entrar a la lista de espera</a>
-      <p class="micro">Gratis y sin compromiso · te llevás 2 regalos</p>
+      <p class="micro">Gratis · te llevás 2 regalos y tu lugar en la masterclass del 27 de enero</p>
       <ul class="proof" aria-label="Credenciales">
         <li><b>#1 mundial</b>Top Creator en Employer Branding · Favikon</li>
         <li><b>+60</b>multinacionales como clientes</li>
@@ -356,7 +366,7 @@ footer{font-size:14px}
         <h2 id="out">Lo que cambia <em>cuando tu voz se ve.</em></h2>
         <p class="soft" style="margin-top:18px">Voz Ejecutiva es el programa para founders, CEOs y directores: en 8 encuentros en vivo armás tu posicionamiento, tu perfil y un sistema de contenido con IA para lograrlo.</p>
         <ul class="when" aria-label="Datos de la cohorte"><li>Desde el 17 de febrero</li><li>8 clases en vivo</li><li>Cupo limitado</li></ul>
-        <a class="cta" href="#lista">Quiero mi lugar en la cohorte 2</a>
+        <a class="cta" href="#lista">Quiero entrar a la lista de espera</a>
       </div>
       <ul class="hwant">
         <li><b>Que te busquen a vos</b>clientes, socios y talento que llegan solos<i>A mí: 11 ejecutivos de 4 países llegaron a la cohorte 1</i></li>
@@ -365,6 +375,17 @@ footer{font-size:14px}
         <li><b>Ser la única opción</b>una categoría propia, fuera del mar de perfiles iguales<i>A mí: #1 de habla hispana en Communication Skills · Favikon</i></li>
       </ul>
     </div>
+  </div>
+</section>
+
+<section class="band" id="paraquien">
+  <div class="wrap">
+    <h2>Para quién es</h2>
+    <div class="fit">
+      <div><h3>Es para vos si</h3><ul id="yes"></ul></div>
+      <div><h3>No es para vos si</h3><ul id="no"></ul></div>
+    </div>
+    <div class="test"><strong>3 seg.</strong><p>Es lo que tarda alguien en decidir si te sigue cuando entra a tu perfil. ¿Puede contar en una línea de qué sos referente? Si la respuesta es no, por ahí empezamos. <a class="tlink" href="#lista">Llevate gratis el checklist de los 3 segundos →</a></p></div>
   </div>
 </section>
 
@@ -379,13 +400,7 @@ footer{font-size:14px}
   <div class="wrap">
       <h2>Le di voz a marcas y a ejecutivos. <em>La mía quedó en <span class="ul ink anno">borrador.<svg class="draw" viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M5 18 C70 9 150 6 295 12"/><path pathLength="1" d="M40 26 C120 19 200 18 262 22"/></svg></span></em></h2>
       <p class="soft" style="margin-top:20px">Durante 30 años estuve detrás de la comunicación de empresas como Apple, Unilever y Walmart, y de lo que decían sus líderes. En enero de 2026 empecé a publicar mis ideas en LinkedIn. Lo que enseño en Voz Ejecutiva es el sistema que usé.</p>
-      <div class="social">
-        <a href="https://www.linkedin.com/in/vero-lombardo/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>LinkedIn</a>
-        <button type="button" class="linkbtn" data-nl><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3z M3 6l9 7 9-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Newsletter Voz Ejecutiva</button>
-        <span class="soon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.6" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.6" cy="6.4" r="1.3" fill="currentColor"/></svg>Instagram · muy pronto</span>
-      </div>
-
-  </div>
+</div>
 </section>
 
 <section class="band dark" id="numeros">
@@ -414,7 +429,6 @@ footer{font-size:14px}
     <div>
       <h2>Ocho clases, <em><span class="hl anno">un sistema tuyo.<svg class="draw" viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M4 16 C80 12 180 18 296 14"/></svg></span></em></h2>
       <p class="soft" style="margin-top:20px">Cada miércoles trabajamos una parte y te llevás un entregable. Al final no tenés apuntes: tenés un proyecto de Claude que conoce tu posicionamiento, tu audiencia y tu forma de escribir.</p>
-      <a class="cta ghost" href="#incluye">Ver todo lo que incluye</a>
     </div>
     <ol class="steps" id="steps"></ol>
   </div>
@@ -426,17 +440,10 @@ footer{font-size:14px}
     <h2>Todo lo que te llevás. <em>Listo para usar desde la primera semana.</em></h2>
     <div class="kit">
       <ul class="take">
-        <li><span class="ck"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><b>Campus virtual</b><span>todo el material ordenado, clase por clase, con acceso por 1 año y las actualizaciones del programa</span></div></li>
-        <li><span class="ck"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><b>Todas las clases en vivo</b><span>8 encuentros, los miércoles</span></div></li>
-        <li><span class="ck"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><b>Las grabaciones</b><span>para volver a cada clase cuando quieras</span></div></li>
-        <li><span class="ck"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><b>Tu proyecto armado en Claude</b><span>que conoce tu posicionamiento, tu audiencia y tu forma de escribir</span></div></li>
-        <li><span class="ck"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><b>Todos los prompts</b><span>el prompt maestro y el optimizador de perfil</span></div></li>
-        <li><span class="ck"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><b>Todas las skills</b><span>post por bloques, post conversado y ganchos para LinkedIn</span></div></li>
-        <li><span class="ck"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><b>Guía de arquetipos de autodescubrimiento</b><span>para encontrar desde dónde hablás</span></div></li>
-        <li><span class="ck"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><b>Ejercicios adicionales</b><span>para practicar entre clase y clase</span></div></li>
-        <li><span class="ck"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><b>Todos los entregables</b><span>los que creás en tu proyecto y lo que armamos en las otras clases</span></div></li>
-        <li><span class="ck"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><b>Tu guía de hooks</b><span>para que la primera línea haga que sigan leyendo</span></div></li>
-        <li><span class="ck"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><b>Challenge de 30 días y grupo de la cohorte</b><span>para publicar con constancia y recibir feedback</span></div></li>
+        <li><span class="ck"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><b>En vivo conmigo</b><ul><li>8 clases de 2 horas, los miércoles: 16 horas de concepto y práctica</li><li>Sesiones de repaso para revisar tu perfil, tus posts y tus dudas</li><li>De regalo, una sesión extra sobre lead magnets y newsletter</li></ul></div></li>
+        <li><span class="ck"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><b>Tu sistema en Claude</b><ul><li>Un proyecto que conoce tu posicionamiento, tu audiencia y tu forma de escribir</li><li>El prompt maestro y el optimizador de perfil</li><li>Skills para escribir posts y ganchos de LinkedIn</li></ul></div></li>
+        <li><span class="ck"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><b>Guías y práctica</b><ul><li>Guía de arquetipos, para encontrar desde dónde hablás</li><li>Guía de hooks, para que la primera línea haga que sigan leyendo</li><li>Ejercicios y entregables de cada clase</li></ul></div></li>
+        <li><span class="ck"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><b>Acompañamiento y acceso</b><ul><li>Grupo de la cohorte y challenge de 30 días, con feedback</li><li>Campus con todas las grabaciones y materiales</li><li>Acceso por 1 año, con las actualizaciones del programa</li></ul></div></li>
       </ul>
       <div class="mock anno" role="img" aria-label="Mock-up del campus de Voz Ejecutiva en una laptop: clases en vivo, grabaciones, proyecto en Claude, prompts, skills, guía de arquetipos, ejercicios, entregables y guía de hooks">
         <div aria-hidden="true">
@@ -451,29 +458,7 @@ footer{font-size:14px}
         </div>
       </div>
     </div>
-    <div class="facts">
-      <div><strong>16 h</strong><b>en vivo conmigo</b><span>8 encuentros de 2 horas, con concepto y práctica en cada uno</span></div>
-      <div><strong>+1</strong><b>sesión de regalo</b><span>lead magnets y newsletter, para convertir lectores en contactos</span></div>
-      <div><strong>Repasos</strong><b>sesiones conmigo</b><span>para revisar tu perfil, tus posts y tus dudas</span></div>
-      <div><strong>Pago</strong><b>como te quede cómodo</b><span>con tarjeta de crédito o por transferencia bancaria</span></div>
-    </div>
-    <a class="cta" href="#lista">Quiero mi lugar en la cohorte 2</a>
-  </div>
-</section>
-
-<section class="band">
-  <div class="wrap">
-    <h2>Para quién es</h2>
-    <div class="fit">
-      <div><h3>Es para vos si</h3><ul id="yes"></ul></div>
-      <div><h3>No es para vos si</h3><ul id="no"></ul></div>
-    </div>
-  </div>
-</section>
-
-<section class="band" style="padding-top:0">
-  <div class="wrap">
-    <div class="test" style="margin-top:0"><strong>3 seg.</strong><p>Es lo que tarda alguien en decidir si te sigue cuando entra a tu perfil. ¿Puede contar en una línea de qué sos referente? Si la respuesta es no, por ahí empezamos. <a class="tlink" href="#lista">Revisá el tuyo con el checklist de los 3 segundos, gratis →</a></p></div>
+    <a class="cta" href="#lista">Quiero entrar a la lista de espera</a>
   </div>
 </section>
 
@@ -482,22 +467,31 @@ footer{font-size:14px}
     <h2>Fechas y precio</h2>
     <div class="dates" id="dates"></div>
     <div class="price">
-      <div class="on anno"><span class="plabel">Si te inscribís en el live</span><strong><span class="circ">USD 990<svg class="draw" viewBox="0 0 200 100" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M104 8 C50 4 6 24 8 52 C10 82 70 96 120 92 C170 88 196 66 192 42 C188 18 150 6 92 12 C78 14 66 18 58 22"/></svg></span></strong><span>Solo para la lista de espera</span><p class="pnote hand"><svg class="draw" viewBox="0 0 120 80" aria-hidden="true"><path pathLength="1" d="M110 70 C80 74 40 60 22 14"/><path pathLength="1" d="M8 30 L22 11 L37 27"/></svg>ahorrás USD 210</p></div>
-      <div><span class="soft">Precio de lista</span><strong>USD 1.200</strong><span class="soft">Desde el cierre del live</span></div>
+      <div class="on anno"><span class="plabel">Precio para la lista de espera</span><strong><span class="circ">USD 990<svg class="draw" viewBox="0 0 200 100" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M104 8 C50 4 6 24 8 52 C10 82 70 96 120 92 C170 88 196 66 192 42 C188 18 150 6 92 12 C78 14 66 18 58 22"/></svg></span></strong><span>Si te inscribís en la masterclass del 27 de enero</span><p class="pnote hand"><svg class="draw" viewBox="0 0 120 80" aria-hidden="true"><path pathLength="1" d="M110 70 C80 74 40 60 22 14"/><path pathLength="1" d="M8 30 L22 11 L37 27"/></svg>ahorrás USD 210</p></div>
+      <div><span class="soft">Precio de lista</span><strong>USD 1.200</strong><span class="soft">Después de la masterclass y hasta el 12 de febrero</span></div>
     </div>
-    <div class="pcta"><a class="cta" href="#lista">Asegurar el precio de USD 990</a><span>Dejás tus datos hoy y pagás cuando abran las inscripciones, o reservás ahora.</span></div>
+    <div class="pcta"><a class="cta" href="#lista">Quiero el precio de USD 990</a><span>Hoy solo dejás tus datos. Al inscribirte pagás con tarjeta de crédito o por transferencia bancaria.</span></div>
+  </div>
+</section>
+
+<section class="band" id="faq">
+  <div class="wrap">
+    <h2>Preguntas frecuentes</h2>
+    <div id="faq-list" style="margin-top:16px"></div>
   </div>
 </section>
 
 <section class="band gris" id="lista">
   <div class="wrap lgrid">
     <div class="lr">
+      <p class="eyebrow">Cohorte 2 · desde el miércoles 17 de febrero</p>
       <h2>Entrá a la <em>lista de espera.</em></h2>
-      <div class="paths">
-        <div><b>¿Ya decidiste?</b><span>Reservá tu lugar ahora a USD 990.</span><a class="pay" href="#" data-pay>Pagar ahora</a></div>
-        <div><b>¿Lo estás pensando?</b><span>Dejá tus datos y llevate 2 regalos.</span><a class="pay ghost" href="#f">Quiero los regalos</a></div>
-      </div>
-      <p class="soft" style="margin-top:20px">Te mando la <b>guía de hooks para ejecutivos</b> y el <b>checklist de perfil de los 3 segundos</b>, te aviso la fecha del live y te guardo el precio de USD 990. No es una inscripción ni un pago.</p>
+      <p class="lcl">Tu trayectoria ya existe. Hagamos que se vea.</p>
+      <ul class="gets">
+        <li><b>Hoy:</b> la guía de hooks para ejecutivos y el checklist de perfil de los 3 segundos</li>
+        <li><b>El 27 de enero:</b> tu lugar en la masterclass gratuita en vivo</li>
+        <li><b>Al inscribirte:</b> USD 990 en vez de USD 1.200</li>
+      </ul>
       <div class="fnote hand anno">dejá tus datos acá<svg class="draw" viewBox="0 0 180 70" aria-hidden="true"><path pathLength="1" d="M6 40 C40 64 110 62 168 26"/><path pathLength="1" d="M146 21 L170 25 L162 47"/></svg></div>
       <div id="slot">
       <form id="f" novalidate>
@@ -505,25 +499,23 @@ footer{font-size:14px}
           <label>Nombre<input id="nombre" name="nombre" autocomplete="given-name" required></label>
           <label>Email<input id="email" name="email" type="email" autocomplete="email" required></label>
         </div>
-        <div class="row">
-          <label>País<input id="pais" name="pais" autocomplete="country-name" required></label>
-          <label>Cargo<input id="cargo" name="cargo" autocomplete="organization-title" placeholder="Ej.: directora de Finanzas"></label>
-        </div>
-        <label>Tu perfil de LinkedIn (opcional)<input id="linkedin" name="linkedin" type="url" placeholder="linkedin.com/in/…"></label>
+        <label>Cargo<input id="cargo" name="cargo" autocomplete="organization-title" placeholder="Ej.: directora de Finanzas" required></label>
         <label>¿Qué querés lograr en LinkedIn?
           <select id="objetivo" name="objetivo" required>
             <option value="">Elegí una opción</option>
             <option>Que me citen y me consulten por mi tema</option>
             <option>Que me inviten a hablar en eventos</option>
-            <option>Ser Top Voice o creadora destacada</option>
+            <option>Que LinkedIn me destaque como referente</option>
             <option>Ordenar mi perfil y empezar a publicar</option>
           </select>
         </label>
         <label class="ok"><input id="acepto" type="checkbox" required> Acepto recibir mails de Vero Lombardo sobre Voz Ejecutiva. Me puedo dar de baja cuando quiera.</label>
         <p class="err" id="err" hidden></p>
-        <button type="submit">Quiero mi lugar y los 2 regalos</button>
+        <button type="submit">Entrar y recibir los regalos</button>
+        <small class="fsm">Es gratis. No es una inscripción ni un pago.</small>
       </form>
     </div>
+    <p class="ya">¿Ya decidiste? <a href="#" data-pay>Reservá tu lugar ahora a USD 990</a></p>
     </div>
     <img class="lphoto" src="img/vero-banco.jpg" alt="Vero Lombardo sentada en un banco alto con una laptop, con traje de cuero negro" loading="lazy">
   </div>
@@ -531,17 +523,13 @@ footer{font-size:14px}
 
 <section class="band dark" id="servicios">
   <div class="wrap">
-    <p class="eyebrow">Formas de trabajar conmigo</p>
-    <h2>De la cohorte <em>a todo el directorio.</em></h2>
-    <ol class="tiers"><li class="hot"><p class="eyebrow">Para vos</p><h3>Voz Ejecutiva · cohorte</h3><p class="soft">8 clases en vivo, el grupo de la cohorte y tu proyecto de Claude.</p><strong>USD 1.200</strong><small>USD 990 si te inscribís en el live</small><a href="#lista">Lista de espera</a></li><li class=""><p class="eyebrow">Para founders</p><h3>Founders</h3><p class="soft">La cohorte más tres sesiones 1:1 conmigo.</p><strong>USD 1.900</strong><a href="#lista">Lista de espera</a></li><li class=""><p class="eyebrow">Para el CEO</p><h3>BRI CEO</h3><p class="soft">90 días de trabajo 1:1.</p><strong>USD 6.000</strong><a href="mailto:hola@veronicalombardo.com?subject=BRI%20CEO">Escribime</a></li><li class=""><p class="eyebrow">Para la empresa</p><h3>BRI Empresa</h3><p class="soft">Para el equipo directivo.</p><strong>A cotizar</strong><a href="mailto:hola@veronicalombardo.com?subject=BRI%20Empresa">Pedí una propuesta</a></li><li class=""><p class="eyebrow">Para equipos</p><h3>Workshop LinkedIn</h3><p class="soft">Un taller de LinkedIn para tu equipo.</p><strong>USD 900</strong><a href="mailto:hola@veronicalombardo.com?subject=Workshop%20LinkedIn">Escribime</a></li></ol>
-    <p class="soft" style="margin-top:24px;max-width:46em">También trabajo con empresas en employee advocacy, comunicación interna y marca empleadora con el Método BRIDGE, y doy keynotes. <a href="mailto:hola@veronicalombardo.com?subject=Programas%20para%20empresas">Escribime a hola@veronicalombardo.com</a>.</p>
-  </div>
-</section>
-
-<section class="band" id="faq">
-  <div class="wrap">
-    <h2>Preguntas frecuentes</h2>
-    <div id="faq" style="margin-top:16px"></div>
+    <h2>¿Buscás algo <em>más a medida?</em></h2>
+    <ul class="mas">
+      <li><b>Founders</b><span>La cohorte más tres sesiones 1:1 conmigo.</span><strong>USD 1.900</strong><a href="mailto:hola@veronicalombardo.com?subject=Founders">Escribime</a></li>
+      <li><b>BRI CEO</b><span>90 días de trabajo 1:1.</span><strong>USD 6.000</strong><a href="mailto:hola@veronicalombardo.com?subject=BRI%20CEO">Escribime</a></li>
+      <li><b>Para empresas</b><span>Programa para el equipo directivo, workshops de LinkedIn, employee advocacy y keynotes.</span><strong>A cotizar</strong><a href="mailto:hola@veronicalombardo.com?subject=Programas%20para%20empresas">Pedí una propuesta</a></li>
+    </ul>
+    <p class="soft" style="margin-top:8px">O escribime directo a hola@veronicalombardo.com.</p>
   </div>
 </section>
 
@@ -567,16 +555,6 @@ footer{font-size:14px}
     </form>
   </div>
 </dialog>
-
-<section class="band close" aria-labelledby="cierre">
-  <div class="wrap">
-    <p class="eyebrow">Cohorte 2 · desde el miércoles 17 de febrero de 2027</p>
-    <h2 id="cierre">Tu trayectoria ya existe. <em>Hagamos que se vea.</em></h2>
-    <a class="cta" href="#lista">Quiero mi lugar en la cohorte 2</a>
-    <p class="micro">Cupo limitado · 16 horas en vivo conmigo · USD 990 solo para la lista de espera</p>
-  </div>
-</section>
-
 
 <footer class="band dark"><div class="wrap foot">
   <span>Vero Lombardo · Voz Ejecutiva</span>
@@ -637,7 +615,8 @@ footer{font-size:14px}
     } catch (e) {}
   })();
 
-  // Pop-up del newsletter: aparece al entrar, una sola vez por visitante
+  // Pop-up del newsletter: segunda oportunidad para quien no se anotó en la lista.
+  // Aparece al pasar de largo el formulario o al irse de la página (escritorio), una sola vez.
   const NL_ENDPOINT = ""; // URL del formulario del newsletter (herramienta de email a definir)
   const nl = document.getElementById("nl");
   const nlSeen = () => { try { return localStorage.getItem("ve-nl") } catch (e) { return null } };
@@ -647,7 +626,13 @@ footer{font-size:14px}
   nl.addEventListener("click", e => { if (e.target === nl) nl.close(); });
   nl.addEventListener("close", () => { if (!nlSeen()) nlMark("cerrado"); });
   document.querySelectorAll("[data-nl]").forEach(b => b.addEventListener("click", nlOpen));
-  if (!nlSeen()) setTimeout(nlOpen, 1500);
+  const nlAuto = () => { if (!nlSeen() && !document.querySelector("#f :focus") && ![...document.querySelectorAll("#f input:not([type=checkbox])")].some(i => i.value)) nlOpen(); };
+  if ("IntersectionObserver" in window) {
+    const no = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { no.disconnect(); nlAuto(); } }, { threshold: .2 });
+    no.observe(document.querySelector("footer"));
+  }
+  const t0nl = Date.now();
+  document.documentElement.addEventListener("mouseleave", e => { if (e.clientY <= 0 && Date.now() - t0nl > 20000) nlAuto(); });
   document.getElementById("nlf").addEventListener("submit", async e => {
     e.preventDefault();
     const n = document.getElementById("nln").value.trim(), m = document.getElementById("nle").value.trim();
@@ -669,7 +654,7 @@ footer{font-size:14px}
   const PAY_MAIL = "mailto:hola@veronicalombardo.com?subject=" + encodeURIComponent("Quiero reservar mi lugar en Voz Ejecutiva, cohorte 2");
   const TRANSFER_MAIL = "mailto:hola@veronicalombardo.com?subject=" + encodeURIComponent("Voz Ejecutiva cohorte 2: pago por transferencia");
   const wirePay = root => {
-    root.querySelectorAll("[data-pay]").forEach(a => { a.href = PAY_URL || PAY_MAIL; if (PAY_URL) { a.target = "_blank"; a.rel = "noopener"; } });
+    root.querySelectorAll("[data-pay]").forEach(a => { a.href = PAY_URL || PAY_MAIL; if (!PAY_URL && a.classList.contains("pay")) a.textContent = "Reservar por mail"; if (PAY_URL) { a.target = "_blank"; a.rel = "noopener"; } });
     root.querySelectorAll("[data-transfer]").forEach(a => a.href = TRANSFER_MAIL);
   };
   wirePay(document);
@@ -714,8 +699,8 @@ footer{font-size:14px}
     "Buscás trucos para viralizar sin tener algo para decir"
   ];
   const dates = [
-    ["Hoy", "lista de espera abierta"],
-    ["27 ene", "masterclass gratuita en vivo"],
+    ["Hoy", "entrás a la lista y te llevás los 2 regalos"],
+    ["27 ene", "masterclass gratuita en vivo, con el precio de USD 990"],
     ["12 feb", "cierre de inscripciones"],
     ["17 feb", "clase 1 de la cohorte 2"]
   ];
@@ -724,8 +709,9 @@ footer{font-size:14px}
     ["¿Necesito saber usar Claude?", "No. En la clase 1 armamos tu proyecto paso a paso, con guías escritas para cada parte."],
     ["¿Cuánto tiempo por semana necesito?", "Fuera de la clase en vivo de los miércoles, el que quieras. Las grabaciones y los materiales te quedan disponibles durante 1 año, con las actualizaciones que se le hagan al programa, así que podés avanzar a tu ritmo y según tu agenda."],
     ["¿Qué pasa si falto a una clase?", "Todas quedan grabadas y el material de cada clase queda en el campus, con acceso durante 1 año."],
-    ["¿Para quién es?", "Para founders, CEOs, directoras y directores que ya tienen trayectoria y quieren que se vea. Si tu empresa quiere hacerlo con todo el equipo, mirá los programas para empresas."],
-    ["¿Cómo se paga?", "Con tarjeta de crédito o por transferencia bancaria. Te paso los detalles en el live. Estar en la lista no te compromete a nada."]
+    ["¿Me sirve si casi no publico?", "Sí. Empezamos por el posicionamiento y el perfil, y después pasamos al contenido. No necesitás tener posts publicados para arrancar."],
+    ["¿Cómo se paga?", "Con tarjeta de crédito o por transferencia bancaria. Te paso los detalles en la masterclass."],
+    ["¿Qué pasa cuando me anoto en la lista?", "Recibís los 2 regalos, tu lugar en la masterclass gratuita del 27 de enero y el precio de USD 990 si te inscribís ese día. No es una inscripción ni un pago, y no te compromete a nada."]
   ];
 
   const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -734,7 +720,7 @@ footer{font-size:14px}
   document.getElementById("yes").innerHTML = yes.map(x => `<li>${esc(x)}</li>`).join("");
   document.getElementById("no").innerHTML = no.map(x => `<li>${esc(x)}</li>`).join("");
   document.getElementById("dates").innerHTML = dates.map(d => `<div><strong>${esc(d[0])}</strong><span class="soft">${esc(d[1])}</span></div>`).join("");
-  document.getElementById("faq").innerHTML = faq.map(q => `<details><summary>${esc(q[0])}</summary><p>${esc(q[1])}</p></details>`).join("");
+  document.getElementById("faq-list").innerHTML = faq.map(q => `<details><summary>${esc(q[0])}</summary><p>${esc(q[1])}</p></details>`).join("");
 
   const f = document.getElementById("f");
   const err = document.getElementById("err");
@@ -742,8 +728,8 @@ footer{font-size:14px}
     e.preventDefault();
     const v = id => document.getElementById(id).value.trim();
     const email = v("email");
-    if (!v("nombre") || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email) || !v("pais") || !v("objetivo") || !document.getElementById("acepto").checked) {
-      err.textContent = "Completá nombre, un email válido, país y objetivo, y aceptá recibir los mails.";
+    if (!v("nombre") || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email) || !v("cargo") || !v("objetivo") || !document.getElementById("acepto").checked) {
+      err.textContent = "Completá nombre, un email válido, cargo y objetivo, y aceptá recibir los mails.";
       err.hidden = false;
       return;
     }
@@ -757,7 +743,7 @@ footer{font-size:14px}
     slot.innerHTML = `<div class="ty" tabindex="-1" id="ty">
       <span class="okk"><i>✓</i>Listo</span>
       <h3>Estás en la lista de espera, ${esc(v("nombre"))}.</h3>
-      <p class="soft">Vas a ser de las primeras personas en saber la fecha del live. Tus 2 regalos van camino a <b>${esc(email)}</b>:</p>
+      <p class="soft">Agendá el 27 de enero: es la masterclass en vivo. ${sent ? `Tus 2 regalos van camino a <b>${esc(email)}</b>:` : "Descargá acá tus 2 regalos:"}</p>
       <div class="gifts" aria-label="Guía de hooks para ejecutivos y checklist de perfil de los 3 segundos">
         <div class="gift"><small>Voz Ejecutiva</small><strong>Guía de hooks para ejecutivos</strong></div>
         <div class="plus" aria-hidden="true">+</div>
@@ -765,13 +751,16 @@ footer{font-size:14px}
       </div>
       <span class="free">LOS DOS, GRATIS</span>
       <div class="dl"><a class="pay" href="regalos/guia-de-hooks.pdf" download>Descargar la guía de hooks</a><a class="pay" href="regalos/checklist-perfil.pdf" download>Descargar el checklist</a></div>
-      <ul><li>✓ También te los mandamos por mail</li><li>✓ ¿No llegó en 5 minutos? Mirá en spam o promociones</li></ul>
+      ${sent ? "<ul><li>✓ También te los mandamos por mail</li><li>✓ ¿No llegó en 5 minutos? Mirá en spam o promociones</li></ul>" : ""}
       <div class="up"><b>¿Ya sabés que querés entrar?</b><p>Reservá tu lugar en la cohorte 2 ahora y asegurate el precio de USD 990, en vez de USD 1.200.</p>
         <div class="btns"><a class="pay" href="#" data-pay>Pagar con tarjeta</a><a class="pay ghost" href="#" data-transfer>Pagar por transferencia</a></div></div>
       ${sent ? "" : '<p class="soft" style="font-size:13px">Vista previa: el formulario todavía no está conectado a la herramienta de email, así que tus datos no se guardaron.</p>'}
     </div>`;
     wirePay(slot);
     document.getElementById("ty").focus();
+    document.querySelector(".ya").hidden = true;
+    document.querySelector("#lista .fnote").style.display = "none";
+    nlMark("lista");
   });
 }
 </script>
