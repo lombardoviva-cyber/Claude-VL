@@ -645,7 +645,14 @@ footer{font-size:14px}
 
   // Pop-up del newsletter: segunda oportunidad para quien no se anotó en la lista.
   // Aparece al pasar de largo el formulario o al irse de la página (escritorio), una sola vez.
-  const NL_ENDPOINT = ""; // URL del formulario del newsletter (herramienta de email a definir)
+  // URL de la aplicación web de Google (landing/google/Codigo.gs). Termina en /exec. Sirve para la lista y el newsletter.
+  const ENDPOINT = "";
+  const guardar = async datos => {
+    try {
+      const r = await fetch(ENDPOINT, { method: "POST", body: new URLSearchParams(datos) });
+      return await r.json();
+    } catch (x) { return { ok: false }; }
+  };
   const nl = document.getElementById("nl");
   const nlSeen = () => { try { return localStorage.getItem("ve-nl") } catch (e) { return null } };
   const nlMark = v => { try { localStorage.setItem("ve-nl", v) } catch (e) {} };
@@ -667,7 +674,12 @@ footer{font-size:14px}
     const er = document.getElementById("nlerr");
     if (!n || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m)) { er.textContent = "Completá tu nombre y un email válido."; er.hidden = false; return; }
     er.hidden = true;
-    if (NL_ENDPOINT) { try { await fetch(NL_ENDPOINT, { method: "POST", body: new FormData(e.target), mode: "no-cors" }); } catch (x) {} }
+    if (ENDPOINT) {
+      const bt = e.target.querySelector("button"); bt.disabled = true;
+      const r = await guardar({ tipo: "newsletter", nombre: n, email: m });
+      bt.disabled = false;
+      if (!r.ok) { er.textContent = "No pudimos guardar tus datos. Probá de nuevo en un rato."; er.hidden = false; return; }
+    }
     nlMark("suscripto");
     const box = document.getElementById("nlb");
     box.replaceChildren();
@@ -702,8 +714,6 @@ footer{font-size:14px}
       await dl.save({ filename: name, data: blob });
     } catch (x) {}
   });
-
-  const ENDPOINT = ""; // URL del formulario de tu herramienta de email (ActiveCampaign, MailerLite, etc.)
 
   const steps = [
     ["Posicionamiento", "de qué querés ser referente y para quién"],
@@ -764,14 +774,17 @@ footer{font-size:14px}
     err.hidden = true;
     let sent = false;
     if (ENDPOINT) {
-      try { const r = await fetch(ENDPOINT, { method: "POST", body: new FormData(f) }); sent = r.ok; } catch (x) { sent = false; }
-      if (!sent) { err.textContent = "No pudimos guardar tus datos. Probá de nuevo en un rato."; err.hidden = false; return; }
+      const bt = f.querySelector("button"); bt.disabled = true;
+      const r = await guardar({ nombre: v("nombre"), email, cargo: v("cargo"), objetivo: v("objetivo"), acepto: "si" });
+      bt.disabled = false;
+      sent = r.mail === true;
+      if (!r.ok) { err.textContent = "No pudimos guardar tus datos. Probá de nuevo en un rato."; err.hidden = false; return; }
     }
     const slot = document.getElementById("slot");
     slot.innerHTML = `<div class="ty" tabindex="-1" id="ty">
       <span class="okk"><i>✓</i>Listo</span>
       <h3>Estás en la lista de espera, ${esc(v("nombre"))}.</h3>
-      <p class="soft">Agendá el 27 de enero: es la masterclass en vivo. ${sent ? `Tus 2 regalos van camino a <b>${esc(email)}</b>:` : "Descargá acá tus 2 regalos:"}</p>
+      <p class="soft">Agendá el 27 de enero: es la masterclass en vivo. ${sent ? `Te mandamos tus 2 regalos a <b>${esc(email)}</b>:` : "Descargá acá tus 2 regalos:"}</p>
       <div class="gifts" aria-label="Guía de hooks para ejecutivos y checklist de perfil de los 3 segundos">
         <div class="gift"><small>Voz Ejecutiva</small><strong>Guía de hooks para ejecutivos</strong></div>
         <div class="plus" aria-hidden="true">+</div>
@@ -782,7 +795,7 @@ footer{font-size:14px}
       ${sent ? "<ul><li>✓ También te los mandamos por mail</li><li>✓ ¿No llegó en 5 minutos? Mirá en spam o promociones</li></ul>" : ""}
       <div class="up"><b>¿Ya sabés que querés entrar?</b><p>Reservá tu lugar en la cohorte 2 ahora y asegurate el precio de USD 990, en vez de USD 1.200.</p>
         <div class="btns"><a class="pay" href="#" data-pay>Pagar con tarjeta</a><a class="pay ghost" href="#" data-transfer>Pagar por transferencia</a></div></div>
-      ${sent ? "" : '<p class="soft" style="font-size:13px">Vista previa: el formulario todavía no está conectado a la herramienta de email, así que tus datos no se guardaron.</p>'}
+      ${ENDPOINT ? "" : '<p class="soft" style="font-size:13px">Vista previa: el formulario todavía no está conectado, así que tus datos no se guardaron.</p>'}
     </div>`;
     wirePay(slot);
     document.getElementById("ty").focus();

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<base target="_top">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;1,500&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#2B2B2B;color:#fff;font:400 16px/1.5 "Inter Tight",Arial,sans-serif}
+main{max-width:640px;margin:0 auto;padding:40px 24px}
+h1{font:500 clamp(32px,7vw,46px)/1.05 "Playfair Display",Georgia,serif;margin:0 0 14px}
+h1 em{color:#B8FF9F}
+.sub{margin:0 0 26px;color:#D9D9D9}
+form{display:grid;gap:16px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:grid;gap:6px;font-weight:500;font-size:15px}
+input,select{width:100%;min-height:48px;padding:10px 12px;border:1px solid #C9C9C9;border-radius:6px;background:#fff;color:#1E1E1E;font:inherit;font-size:16px}
+.ok{grid-template-columns:22px 1fr;align-items:start;font-weight:400;color:#D9D9D9}
+.ok input{width:20px;height:20px;min-height:0;margin:2px 0 0;accent-color:#B8FF9F}
+button{min-height:52px;border:0;border-radius:6px;background:#B8FF9F;color:#1E1E1E;font:600 17px "Inter Tight",Arial,sans-serif;cursor:pointer}
+button:disabled{opacity:.6;cursor:wait}
+:focus-visible{outline:3px solid #B8FF9F;outline-offset:2px}
+small{color:#D9D9D9}
+.err{margin:0;padding:10px 12px;border-radius:6px;background:#FFE3E0;color:#8A1C12}
+.trampa{position:absolute;left:-9999px}
+[hidden]{display:none!important}
+@media(max-width:520px){.row{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+  <section id="alta">
+    <h1>Entrá a la <em>lista de espera.</em></h1>
+    <p class="sub">Recibís hoy la guía de hooks para ejecutivos y el checklist de perfil, y tu lugar en la masterclass gratuita del 27 de enero.</p>
+    <form id="f" novalidate>
+      <div class="row">
+        <label>Nombre<input name="nombre" autocomplete="given-name" maxlength="80"></label>
+        <label>Email<input name="email" type="email" autocomplete="email" maxlength="254"></label>
+      </div>
+      <label>Cargo<input name="cargo" autocomplete="organization-title" maxlength="120" placeholder="Ej.: directora de Finanzas"></label>
+      <label>¿Qué querés lograr en LinkedIn?
+        <select name="objetivo">
+          <option value="">Elegí una opción</option>
+          <option>Que me citen y me consulten por mi tema</option>
+          <option>Que me inviten a hablar en eventos</option>
+          <option>Que LinkedIn me destaque como referente</option>
+          <option>Ordenar mi perfil y empezar a publicar</option>
+        </select>
+      </label>
+      <label class="ok"><input name="acepto" type="checkbox" value="si"><span>Acepto recibir mails de Vero Lombardo sobre Voz Ejecutiva. Me puedo dar de baja cuando quiera.</span></label>
+      <div class="trampa" aria-hidden="true"><input name="web" tabindex="-1" autocomplete="off"></div>
+      <p class="err" id="err" role="alert" hidden></p>
+      <button id="b">Entrar y recibir los regalos</button>
+      <small>Es gratis. No es una inscripción ni un pago.</small>
+    </form>
+  </section>
+  <section id="listo" tabindex="-1" hidden>
+    <h1>Estás en la lista, <em id="quien"></em></h1>
+    <p class="sub" id="aviso"></p>
+    <p>Agendá el 27 de enero: es la masterclass gratuita en vivo.</p>
+  </section>
+</main>
+<script>
+(function () {
+  var f = document.getElementById('f'), b = document.getElementById('b'), err = document.getElementById('err');
+  function falla(texto) {
+    err.textContent = texto; err.hidden = false;
+    b.disabled = false; b.textContent = 'Entrar y recibir los regalos';
+  }
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var d = {};
+    new FormData(f).forEach(function (v, k) { d[k] = String(v).trim(); });
+    if (!d.nombre || !/^[^@\s,;<>]+@[^@\s,;<>]+\.[^@\s,;<>]+$/.test(d.email) || !d.cargo || !d.objetivo || d.acepto !== 'si') {
+      falla('Completá nombre, un email válido, cargo y objetivo, y aceptá recibir los mails.');
+      return;
+    }
+    err.hidden = true; b.disabled = true; b.textContent = 'Guardando…';
+    google.script.run
+      .withFailureHandler(function () { falla('No pudimos guardar tus datos. Probá de nuevo en un rato.'); })
+      .withSuccessHandler(function (r) {
+        if (!r || !r.ok) { falla((r && r.error) || 'No pudimos guardar tus datos. Probá de nuevo en un rato.'); return; }
+        document.getElementById('quien').textContent = d.nombre + '.';
+        document.getElementById('aviso').textContent = r.mail
+          ? 'Te mandamos los 2 regalos a ' + d.email + '. Si no los ves en unos minutos, mirá en spam o promociones.'
+          : 'Ya guardamos tus datos. Los 2 regalos te llegan a ' + d.email + ' en las próximas horas.';
+        document.getElementById('alta').hidden = true;
+        var l = document.getElementById('listo'); l.hidden = false; l.focus();
+      })
+      .inscribir(d);
+  });
+})();
+</script>
+</body>
+</html>
