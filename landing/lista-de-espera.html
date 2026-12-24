@@ -75,7 +75,8 @@ html{scroll-padding-top:72px}
 .seen .eyebrow{text-align:center;margin:0 0 16px}
 .seenl{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:16px clamp(24px,3.2vw,48px)}.seenl img{display:block;width:auto;filter:grayscale(1);opacity:.62}.seenl svg{width:17px;height:17px;margin-right:6px;vertical-align:-2px}
 .seenl li{font-weight:700;font-size:clamp(15px,1.35vw,18px);letter-spacing:.01em;color:#8B8B86;white-space:nowrap}
-.about .wrap{max-width:860px;text-align:center}.about h2{text-wrap:balance}.about .social{justify-content:center}
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:clamp(28px,6vw,88px);align-items:center}.about h2{text-wrap:balance}.about img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:6px}
+@media(max-width:760px){.about .wrap{grid-template-columns:1fr}}
 .outs .cta{margin-top:26px}
 ul.when{list-style:none;padding:0;margin:22px 0 0;display:flex;flex-wrap:wrap;gap:8px 18px;font-weight:600;font-size:15px}
 ul.when li{display:flex;align-items:center;gap:8px}
@@ -405,9 +406,12 @@ footer{font-size:14px}
 
 <section class="band about">
   <div class="wrap">
+    <div>
       <h2>Le di voz a marcas y a ejecutivos. <em>La mía quedó en <span class="ul ink anno">borrador.<svg class="draw" viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M5 18 C70 9 150 6 295 12"/><path pathLength="1" d="M40 26 C120 19 200 18 262 22"/></svg></span></em></h2>
       <p class="soft" style="margin-top:20px">Durante 30 años estuve detrás de la comunicación de empresas como Apple, Unilever y Walmart, y de lo que decían sus líderes. En enero de 2026 empecé a publicar mis ideas en LinkedIn. Lo que enseño en Voz Ejecutiva es el sistema que usé.</p>
-</div>
+    </div>
+    <img src="img/vero-escritorio.jpg" width="1120" height="1396" alt="Vero Lombardo de perfil, sentada a una mesa, con el celular en una mano y la laptop abierta" loading="lazy" decoding="async">
+  </div>
 </section>
 
 <section class="band dark" id="numeros">
