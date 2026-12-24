@@ -323,6 +323,13 @@ footer{font-size:14px}
 .mas{list-style:none;margin:28px 0 0;padding:0}.mas li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr) minmax(0,.9fr) auto;gap:6px 24px;align-items:center;padding:18px 0;border-top:1px solid #555}
 .mas b{font-weight:600;font-size:18px}.mas span{color:#BDBDBD;font-size:16px}.mas strong{font-family:"Playfair Display",Georgia,serif;font-weight:500;font-size:24px}.mas a{min-height:44px;display:inline-flex;align-items:center;color:var(--lime);font-weight:600;min-width:9.5em}
 @media(max-width:760px){.mas li{grid-template-columns:minmax(0,1fr) auto}.mas span{grid-column:1/-1;grid-row:2}.mas a{grid-column:1/-1}}
+.dif{background:#fff}.difl,.tres p{text-wrap:pretty}.difl{margin-top:16px;max-width:46em}
+.bri{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0}
+.bri li{border-top:2px solid var(--ink);padding:16px 14px 0 0}.bri strong{display:block;font-family:"Playfair Display",Georgia,serif;font-weight:500;font-size:clamp(52px,6vw,84px);line-height:1;color:var(--ink)}
+.bri b{display:block;margin-top:10px;font-weight:600;font-size:17px}.bri span{display:block;font-size:15px;line-height:1.4;color:var(--soft)}
+.tres{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,44px);margin-top:clamp(32px,4vw,56px)}.tres h3{font-size:22px;line-height:1.25;text-wrap:balance}.tres p{margin:8px 0 0;font-size:16px;color:var(--soft)}
+@media(max-width:900px){.bri{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 0}.tres{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.bri{grid-template-columns:minmax(0,1fr);gap:0}.bri li{display:grid;grid-template-columns:52px minmax(0,1fr);column-gap:14px;padding:12px 0;border-top:1px solid var(--line)}.bri strong{grid-row:1/3;font-size:44px;align-self:center}.bri b{margin:0;align-self:end}}
 </style>
 
 <header class="site">
@@ -365,7 +372,7 @@ footer{font-size:14px}
       <div>
         <h2 id="out">Lo que cambia <em>cuando tu voz se ve.</em></h2>
         <p class="soft" style="margin-top:18px">Voz Ejecutiva es el programa para founders, CEOs y directores: en 8 encuentros en vivo armás tu posicionamiento, tu perfil y un sistema de contenido con IA para lograrlo.</p>
-        <ul class="when" aria-label="Datos de la cohorte"><li>Desde el 17 de febrero</li><li>8 clases en vivo</li><li>Cupo limitado</li></ul>
+        <ul class="when" aria-label="Datos de la cohorte"><li>Desde el 17 de febrero</li><li>8 encuentros en vivo</li><li>Cupo limitado</li></ul>
         <a class="cta" href="#lista">Quiero entrar a la lista de espera</a>
       </div>
       <ul class="hwant">
@@ -424,10 +431,31 @@ footer{font-size:14px}
   </div>
 </section>
 
+<section class="band dif" id="metodo" aria-labelledby="dif">
+  <div class="wrap">
+    <p class="eyebrow">Por qué es distinto</p>
+    <h2 id="dif">Mi criterio, <em>adentro de tu sistema.</em></h2>
+    <p class="soft difl">Voz Ejecutiva está basado en mi Método BRIDGE, el mismo que uso con empresas, llevado a tu marca personal.</p>
+    <ol class="bri" aria-label="Los seis pasos del Método BRIDGE">
+      <li><strong aria-hidden="true">B</strong><b lang="en">Belief</b><span>Creer en el valor de tu trayectoria</span></li>
+      <li><strong aria-hidden="true">R</strong><b lang="en">Research</b><span>Mirar cómo te ven hoy</span></li>
+      <li><strong aria-hidden="true">I</strong><b lang="en">Intent</b><span>Elegir tu posicionamiento</span></li>
+      <li><strong aria-hidden="true">D</strong><b lang="en">Design</b><span>Armar tu plan</span></li>
+      <li><strong aria-hidden="true">G</strong><b lang="en">Go</b><span>Publicar</span></li>
+      <li><strong aria-hidden="true">E</strong><b lang="en">Evolve</b><span>Medir lo que importa</span></li>
+    </ol>
+    <div class="tres">
+      <div><h3>Un método con orden</h3><p>Primero qué querés que piensen de vos, después qué publicás. Así cada post suma a la misma idea.</p></div>
+      <div><h3>Una herramienta con mi forma de trabajar</h3><p>Mis preguntas, estructuras y filtros quedan cargados en tu proyecto de Claude, que escribe con tu voz y es tuyo.</p></div>
+      <div><h3>Yo, en vivo, sobre lo tuyo</h3><p>Revisamos tu perfil y tus posts en los encuentros y en las sesiones de repaso. Esa parte no la hace la IA.</p></div>
+    </div>
+  </div>
+</section>
+
 <section class="band" id="programa">
   <div class="wrap two">
     <div>
-      <h2>Ocho clases, <em><span class="hl anno">un sistema tuyo.<svg class="draw" viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M4 16 C80 12 180 18 296 14"/></svg></span></em></h2>
+      <h2>Ocho encuentros, <em><span class="hl anno">un sistema tuyo.<svg class="draw" viewBox="0 0 300 30" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M4 16 C80 12 180 18 296 14"/></svg></span></em></h2>
       <p class="soft" style="margin-top:20px">Cada miércoles trabajamos una parte y te llevás un entregable. Al final no tenés apuntes: tenés un proyecto de Claude que conoce tu posicionamiento, tu audiencia y tu forma de escribir.</p>
     </div>
     <ol class="steps" id="steps"></ol>
@@ -440,7 +468,7 @@ footer{font-size:14px}
     <h2>Todo lo que te llevás. <em>Listo para usar desde la primera semana.</em></h2>
     <div class="kit">
       <ul class="take">
-        <li><span class="ck"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><b>En vivo conmigo</b><ul><li>8 clases de 2 horas, los miércoles: 16 horas de concepto y práctica</li><li>Sesiones de repaso para revisar tu perfil, tus posts y tus dudas</li><li>De regalo, una sesión extra sobre lead magnets y newsletter</li></ul></div></li>
+        <li><span class="ck"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><b>En vivo conmigo</b><ul><li>8 encuentros de trabajo de 2 horas, los miércoles: concepto y práctica</li><li>Sesiones de repaso para revisar tu perfil, tus posts y tus dudas</li><li>De regalo, una sesión extra sobre lead magnets y newsletter</li></ul></div></li>
         <li><span class="ck"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><b>Tu sistema en Claude</b><ul><li>Un proyecto que conoce tu posicionamiento, tu audiencia y tu forma de escribir</li><li>El prompt maestro y el optimizador de perfil</li><li>Skills para escribir posts y ganchos de LinkedIn</li></ul></div></li>
         <li><span class="ck"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><b>Guías y práctica</b><ul><li>Guía de arquetipos, para encontrar desde dónde hablás</li><li>Guía de hooks, para que la primera línea haga que sigan leyendo</li><li>Ejercicios y entregables de cada clase</li></ul></div></li>
         <li><span class="ck"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3 3 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><b>Acompañamiento y acceso</b><ul><li>Grupo de la cohorte y challenge de 30 días, con feedback</li><li>Campus con todas las grabaciones y materiales</li><li>Acceso por 1 año, con las actualizaciones del programa</li></ul></div></li>
